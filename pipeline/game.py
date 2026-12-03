@@ -33,26 +33,55 @@ RULES = """游戏：谁是卧底（5人局）。
 - 平民第一轮描述别太直白，留一手，别让卧底一下猜出你们的词，但要让同伴能认出你。
 """
 
-STYLE = """表达要求：用中文，口语化，有梗，符合你的人设口头禅。所有说出口的话都极短：一句话，严格遵守字数上限，不说废话。
-内心独白（inner）也只写1-2个短句。"""
+STYLE = """说话风格（最重要）：你就是在朋友聚会上玩游戏的普通人，张嘴就是大白话。
+- 像微信语音/饭桌上随口说的：短、碎、口语，可以带语气词和网络用语，比如“啊”“哎”“诶”“嗯…”“卧槽”“笑死”“绝了”“离谱”“我真服了”“不是吧”“家人们”“蚌埠住了”。
+- 叫别人直接叫名字（就是模型名，比如“GPT-5.2”），可以随口简称。
+- 严禁AI腔：不准比喻、排比、成语堆砌、诗意描写、文绉绉的形容；不准说“根据我的推理”“作为…”“综上所述”“总的来说”“尊敬的各位”“让我们”；不准总结、不准客套、不准讲道理分一二三。
+- 口语正例：
+  描述：“冬天必吃，一群人围着吃”“这玩意儿辣起来要命”“我妈老不让我吃这个”
+  插嘴：“笑死，太明显了吧”“哎不是，你认真的？”
+  投票：“就你，说得太虚了”
+  遗言：“卧槽我真是平民啊”
+- AI腔反例（绝对不要）：
+  “那是一场在红汤中翻滚的味觉盛宴”“根据我的推理，你的描述缺乏实证”“尊敬的各位，第一…第二…”“它承载着团圆与温暖的记忆”
+上面的例子只是示意语气，别照抄原句，用你自己的话说。
+所有说出口的话都极短：一句话，严格遵守字数上限（英文名字算1个字）。内心独白（inner）也只写1-2个短句，同样用大白话。"""
 
 PUNCT = re.compile(r"[\s，。！？、；：,.!?;:…~～—\-“”‘’\"'（）()《》【】]")
 
 
+LATIN = re.compile(r"[A-Za-z0-9][A-Za-z0-9.]*")
+
+
+def _units(text):
+    """Split into counted units: a Latin/number run (a model name like 'Qwen3.6' or 'GPT-5.2') counts as one
+    character, so English names don't eat the Chinese length budget; punctuation/space counts as zero."""
+    out, i = [], 0
+    while i < len(text):
+        m = LATIN.match(text, i)
+        if m:
+            out.append((m.group(), 1))
+            i = m.end()
+        else:
+            out.append((text[i], 0 if PUNCT.match(text[i]) else 1))
+            i += 1
+    return out
+
+
 def clen(text):
-    """Character count ignoring punctuation and whitespace."""
-    return len(PUNCT.sub("", text))
+    """Character count ignoring punctuation and whitespace; a Latin word counts as one."""
+    return sum(n for _, n in _units(text))
 
 
 def clip(text, n):
-    """Keep at most n counted characters, then drop trailing punctuation."""
+    """Keep at most n counted units (never cutting a name in half), then drop trailing punctuation."""
     out, k = [], 0
-    for ch in text:
-        if not PUNCT.match(ch):
+    for u, c in _units(text):
+        if c:
             if k >= n:
                 break
             k += 1
-        out.append(ch)
+        out.append(u)
     return "".join(out).rstrip("，、；：,;:—-…~～ ").strip()
 
 
@@ -88,6 +117,41 @@ def parse_json(text):
     return json.loads(text)
 
 
+# ---------------------------------------------------------------- names
+_CASE = {"glm": "GLM", "gpt": "GPT", "muse": "Muse", "spark": "Spark", "deepseek": "DeepSeek", "qwen": "Qwen",
+         "claude": "Claude", "opus": "Opus", "sonnet": "Sonnet", "haiku": "Haiku", "plus": "Plus", "max": "Max",
+         "flash": "Flash", "pro": "Pro", "turbo": "Turbo", "astra": "Astra", "gemini": "Gemini", "llama": "Llama",
+         "kimi": "Kimi", "grok": "Grok"}
+_DROP = {"open", "instruct", "chat", "preview", "latest"}
+
+
+def display_name(model):
+    """'zai/glm-4.7' -> 'GLM-4.7', 'meta/muse-spark-open' -> 'Muse Spark', 'deepseek/deepseek-v3.1' -> 'DeepSeek V3.1'."""
+    slug = model.split("/", 1)[-1]
+    toks = [t for t in slug.split("-") if t and t not in _DROP and not re.fullmatch(r"\d{4,}", t)]
+    out = []
+    for t in toks:
+        m = re.fullmatch(r"([a-z]+)(\d[\d.]*)", t)
+        if m and m.group(1) in _CASE:          # qwen3.6 -> Qwen3.6
+            out.append(_CASE[m.group(1)] + m.group(2))
+        elif re.fullmatch(r"v\d[\d.]*", t):    # v3.1 -> V3.1
+            out.append(t.upper())
+        else:
+            out.append(_CASE.get(t, t.capitalize() if t.isalpha() else t))
+    # brand-version pairs read as "GLM-4.7" / "GPT-5.2"; everything else is space separated
+    if len(out) >= 2 and out[0] in ("GLM", "GPT") and re.fullmatch(r"\d[\d.]*", out[1]):
+        out = [out[0] + "-" + out[1]] + out[2:]
+    return " ".join(out)
+
+
+def assign_names(players):
+    for p in players:
+        p["display_name"] = p.get("display_name") or display_name(p["model"])
+        p["character"] = p.get("character") or p.get("id") or p["display_name"]
+        p["id"] = p["display_name"]
+    return players
+
+
 # ---------------------------------------------------------------- model pick
 def _ver(s):
     # version numbers only; 4-digit date suffixes (e.g. -0813) are a tie-breaker, not a version
@@ -117,6 +181,7 @@ def pick_models(cfg):
     for p in cfg["players"]:
         if picks.get(p["brand"]):
             p["model"] = picks[p["brand"]]
+            p.pop("display_name", None)
     cfg["commentary_model"] = picks["Claude"] or cfg["commentary_model"]
     return picks
 
@@ -127,7 +192,7 @@ class Game:
         self.cfg = cfg
         self.rng = rng
         self.log = log
-        self.players = [dict(p) for p in cfg["players"]]
+        self.players = assign_names([dict(p) for p in cfg["players"]])
         self.names = [p["id"] for p in self.players]
         self.undercover = rng.choice(self.names)
         self.civ, self.uc = civ, uc
@@ -147,8 +212,8 @@ class Game:
 
     def system_prompt(self, p):
         others = "、".join(n for n in self.names if n != p["id"])
-        return (f"{RULES}\n你的名字是「{p['id']}」（{p['animal']}，由{p['brand']}扮演）。{p['persona']}\n"
-                f"其他玩家：{others}。\n你的词是：「{p['word']}」。绝对不能在发言中说出「{p['word']}」。\n{STYLE}\n"
+        return (f"{RULES}\n你是「{p['id']}」（模型 {p['model']}），大家就叫你{p['id']}。\n"
+                f"其他玩家：{others}（都是AI模型，直接用这些名字称呼他们）。\n你的词是：「{p['word']}」。绝对不能在发言中说出「{p['word']}」。\n{STYLE}\n"
                 "你只能输出一个JSON对象，不要输出任何其他文字。")
 
     def context(self, p):
@@ -392,7 +457,7 @@ class Game:
         return {
             "version": 2,
             "created": datetime.now().isoformat(timespec="seconds"),
-            "players": [{k: p[k] for k in ("id", "seat", "brand", "animal", "model", "word")} for p in self.players],
+            "players": [{k: p[k] for k in ("id", "display_name", "seat", "brand", "model", "character", "word")} for p in self.players],
             "civ_word": self.civ, "uc_word": self.uc, "undercover": self.undercover, "winner": winner,
             "events": self.events,
         }
@@ -412,7 +477,7 @@ def make_commentary(cfg, game):
             lines.append(f"R{e['round']} {e['player']} 出局，{'是' if e['is_undercover'] else '不是'}卧底")
         elif t == "no_elim":
             lines.append(f"R{e['round']} 无人出局")
-    who = "、".join(f"{p['id']}={p['brand']}" for p in game["players"])
+    who = "、".join(p["id"] for p in game["players"])
     prompt = (f"这是一局AI玩「谁是卧底」的完整记录。玩家：{who}。平民词「{game['civ_word']}」，卧底词「{game['uc_word']}」，"
               f"卧底是{game['undercover']}，{'平民' if game['winner']=='civilians' else '卧底'}获胜。\n\n" + "\n".join(lines) +
               "\n\n请作为短视频解说，输出JSON："

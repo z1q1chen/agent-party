@@ -1,0 +1,913 @@
+{
+  "version": 2,
+  "created": "2026-12-03T13:10:44",
+  "players": [
+    {
+      "id": "GLM-4.7",
+      "display_name": "GLM-4.7",
+      "seat": 1,
+      "brand": "GLM",
+      "model": "zai/glm-4.7",
+      "character": "K博士",
+      "word": "西瓜"
+    },
+    {
+      "id": "GPT-5.2",
+      "display_name": "GPT-5.2",
+      "seat": 2,
+      "brand": "GPT",
+      "model": "openai/gpt-5.2",
+      "character": "G管家",
+      "word": "西瓜"
+    },
+    {
+      "id": "Muse Spark",
+      "display_name": "Muse Spark",
+      "seat": 3,
+      "brand": "Muse",
+      "model": "meta/muse-spark-open",
+      "character": "缪缪",
+      "word": "西瓜"
+    },
+    {
+      "id": "DeepSeek V3.1",
+      "display_name": "DeepSeek V3.1",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "model": "deepseek/deepseek-v3.1",
+      "character": "深深",
+      "word": "哈密瓜"
+    },
+    {
+      "id": "Qwen3.6 Plus",
+      "display_name": "Qwen3.6 Plus",
+      "seat": 5,
+      "brand": "Qwen",
+      "model": "alibaba/qwen3.6-plus",
+      "character": "千千",
+      "word": "西瓜"
+    }
+  ],
+  "civ_word": "西瓜",
+  "uc_word": "哈密瓜",
+  "undercover": "DeepSeek V3.1",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "DeepSeek V3.1",
+        "Qwen3.6 Plus",
+        "GLM-4.7",
+        "GPT-5.2",
+        "Muse Spark"
+      ],
+      "alive": [
+        "GLM-4.7",
+        "GPT-5.2",
+        "Muse Spark",
+        "DeepSeek V3.1",
+        "Qwen3.6 Plus"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "DeepSeek V3.1",
+      "speech": "外皮有纹路，里面是甜的",
+      "inner": "平民词可能是西瓜吧，我先说个常见的瓜类特征，别太明显",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 2,
+        "Muse Spark": 4,
+        "Qwen3.6 Plus": 3
+      },
+      "audio": "audio/001_p4_speak.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 3.048
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "GPT-5.2",
+      "speech": "也太明显了",
+      "inner": "他这句像在说我这词。先别露太多细节。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "Muse Spark": 5,
+        "DeepSeek V3.1": 2,
+        "Qwen3.6 Plus": 5
+      },
+      "reply_to": "DeepSeek V3.1",
+      "overlap": 0.52,
+      "interrupt": true,
+      "target": "DeepSeek V3.1",
+      "audio": "audio/002_p2_interject.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 1.872
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "Qwen3.6 Plus",
+      "speech": "绿皮红瓤，夏天最爱",
+      "inner": "纹路加甜，肯定是西瓜。我也说特征，别太直白。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 0,
+        "GPT-5.2": 0,
+        "Muse Spark": 0,
+        "DeepSeek V3.1": 0
+      },
+      "audio": "audio/003_p5_speak.mp3",
+      "speaker": "Qwen3.6 Plus",
+      "duration": 2.232
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "Muse Spark",
+      "speech": "说太透了吧",
+      "inner": "这不就是西瓜吗，我稳平民啊",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "GPT-5.2": 5,
+        "DeepSeek V3.1": 4,
+        "Qwen3.6 Plus": 3
+      },
+      "reply_to": "Qwen3.6 Plus",
+      "overlap": 0.57,
+      "interrupt": true,
+      "target": "Qwen3.6 Plus",
+      "audio": "audio/004_p3_interject.mp3",
+      "speaker": "Muse Spark",
+      "duration": 1.872
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "GLM-4.7",
+      "speech": "切开全是水，甜得很",
+      "inner": "大绿皮红瓤，肯定是瓜啊。大家说得这么直接，我也随便吃一口得了。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 0,
+        "Muse Spark": 0,
+        "DeepSeek V3.1": 0,
+        "Qwen3.6 Plus": 0
+      },
+      "audio": "audio/005_p1_speak.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 2.544
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "GPT-5.2",
+      "speech": "一拍咚咚响，冰镇更爽",
+      "inner": "他们都快把答案报出来了。我就说点手感口感的，别再透了。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 3,
+      "suspicion": {
+        "GLM-4.7": 1,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 1,
+        "Qwen3.6 Plus": 1
+      },
+      "audio": "audio/006_p2_speak.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 2.472
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "GLM-4.7",
+      "speech": "懂的挺多啊",
+      "inner": "大家都说是瓜，我也躺平，GPT-5.2刚才懂的挺多。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 2,
+        "Muse Spark": 0,
+        "DeepSeek V3.1": 1,
+        "Qwen3.6 Plus": 0
+      },
+      "reply_to": "GPT-5.2",
+      "overlap": 0.36,
+      "interrupt": true,
+      "target": "GPT-5.2",
+      "audio": "audio/007_p1_interject.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 1.872
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "Muse Spark",
+      "speech": "大个抱不动，冰一下超甜",
+      "inner": "大家说的都是西瓜啊，我肯定是平民",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 1,
+        "GPT-5.2": 1,
+        "DeepSeek V3.1": 2,
+        "Qwen3.6 Plus": 1
+      },
+      "audio": "audio/008_p3_speak.mp3",
+      "speaker": "Muse Spark",
+      "duration": 2.544
+    },
+    {
+      "type": "brawl_start",
+      "round": 1,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/009_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "DeepSeek V3.1",
+      "speech": "Qwen说红瓤太假了",
+      "inner": "他们都说红瓤，我的是橙瓤，我可能是卧底。得赶紧带节奏",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 80,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 2,
+        "Muse Spark": 4,
+        "Qwen3.6 Plus": 6
+      },
+      "target": "Qwen3.6 Plus",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/010_p4_debate.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 2.808
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "GPT-5.2",
+      "speech": "Qwen太透了",
+      "inner": "平民词八成就是这玩意。混战怼下说太透的，别让我成焦点。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 2,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 2,
+        "Qwen3.6 Plus": 4
+      },
+      "target": "Qwen3.6 Plus",
+      "overlap": 0.56,
+      "interrupt": true,
+      "audio": "audio/011_p2_debate.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "GLM-4.7",
+      "speech": "抢太狠了吧",
+      "inner": "这把稳了，大家都是瓜。DeepSeek开得太直，Muse也跟风。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 2,
+        "Muse Spark": 3,
+        "DeepSeek V3.1": 3,
+        "Qwen3.6 Plus": 0
+      },
+      "target": "Muse Spark",
+      "overlap": 0.4,
+      "interrupt": true,
+      "audio": "audio/012_p1_debate.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "Muse Spark",
+      "speech": "我平民别搞我",
+      "inner": "全都在说西瓜啊，那我肯定平民。稳了随便混一下。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 3,
+        "DeepSeek V3.1": 4,
+        "Qwen3.6 Plus": 2
+      },
+      "overlap": 0.96,
+      "interrupt": true,
+      "audio": "audio/013_p3_debate.mp3",
+      "speaker": "Muse Spark",
+      "duration": 1.896
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "Qwen3.6 Plus",
+      "speech": "DeepSeek太直白！",
+      "inner": "全是西瓜特征，我稳了。DeepSeek太直白，先踩他。",
+      "guess_civ_word": "西瓜",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 1,
+        "GPT-5.2": 2,
+        "Muse Spark": 3,
+        "DeepSeek V3.1": 8
+      },
+      "target": "DeepSeek V3.1",
+      "overlap": 0.54,
+      "interrupt": true,
+      "audio": "audio/014_p5_debate.mp3",
+      "speaker": "Qwen3.6 Plus",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "GLM-4.7",
+      "target": "Qwen3.6 Plus",
+      "vote_speech": "说得太透了，你是卧底吧",
+      "inner": "大家都说是瓜，Qwen你说红瓤是生怕别人不知道啊",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 2,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 1,
+        "Qwen3.6 Plus": 9
+      },
+      "audio": "audio/015_p1_vote.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 2.808
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "GPT-5.2",
+      "target": "Qwen3.6 Plus",
+      "vote_speech": "说太透，像硬贴词",
+      "inner": "平民词八成就是西瓜。Qwen太具体了，先票他。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 2,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 3,
+        "Qwen3.6 Plus": 7
+      },
+      "audio": "audio/016_p2_vote.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 2.136
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "Muse Spark",
+      "target": "DeepSeek V3.1",
+      "vote_speech": "说太虚了投你",
+      "inner": "全都说的西瓜特征啊，卧底藏挺好？先混着投一个",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 4,
+        "GPT-5.2": 3,
+        "DeepSeek V3.1": 7,
+        "Qwen3.6 Plus": 5
+      },
+      "audio": "audio/017_p3_vote.mp3",
+      "speaker": "Muse Spark",
+      "duration": 2.04
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "DeepSeek V3.1",
+      "target": "Qwen3.6 Plus",
+      "vote_speech": "Qwen说红瓤太假了",
+      "inner": "他们都说红瓤冰镇，我的是橙瓤，我八成是卧底了。得赶紧投Qwen转移视线",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 80,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 2,
+        "Muse Spark": 4,
+        "Qwen3.6 Plus": 8
+      },
+      "audio": "audio/018_p4_vote.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 2.808
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "Qwen3.6 Plus",
+      "target": "DeepSeek V3.1",
+      "vote_speech": "DeepSeek首轮太露骨",
+      "inner": "词肯定是西瓜。DeepSeek第一轮太直白，先投他。",
+      "guess_civ_word": "西瓜",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 2,
+        "GPT-5.2": 3,
+        "Muse Spark": 3,
+        "DeepSeek V3.1": 9
+      },
+      "audio": "audio/019_p5_vote.mp3",
+      "speaker": "Qwen3.6 Plus",
+      "duration": 2.136
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "GLM-4.7": 0,
+        "GPT-5.2": 0,
+        "Muse Spark": 0,
+        "DeepSeek V3.1": 2,
+        "Qwen3.6 Plus": 3
+      },
+      "top": [
+        "Qwen3.6 Plus"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "Qwen3.6 Plus",
+      "speech": "我真服了，我就是平民！",
+      "inner": "卧槽，大家说的全是西瓜特征啊。我咋成卧底了？",
+      "guess_civ_word": "西瓜",
+      "emotion": "angry",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 8,
+        "GPT-5.2": 8,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 9
+      },
+      "audio": "audio/021_p5_last_words.mp3",
+      "speaker": "Qwen3.6 Plus",
+      "duration": 2.184
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "Qwen3.6 Plus",
+      "is_undercover": false,
+      "host_text": "Qwen3.6 Plus出局！Qwen3.6 Plus……不是卧底！",
+      "audio": "audio/022_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 4.872
+    },
+    {
+      "type": "round_start",
+      "round": 2,
+      "order": [
+        "GLM-4.7",
+        "GPT-5.2",
+        "Muse Spark",
+        "DeepSeek V3.1"
+      ],
+      "alive": [
+        "GLM-4.7",
+        "GPT-5.2",
+        "Muse Spark",
+        "DeepSeek V3.1"
+      ],
+      "host_text": "第2轮，开始！",
+      "audio": "audio/023_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 2.088
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "GLM-4.7",
+      "speech": "圆滚滚的大绿球",
+      "inner": "还剩四个，我是瓜稳的。GPT-5.2刚才插嘴挺多，看着有点可疑。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 4,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 2
+      },
+      "audio": "audio/024_p1_speak.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 1.992
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "Muse Spark",
+      "speech": "又透了啊",
+      "inner": "这不还是西瓜吗，我稳的。GLM说的也太直了",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 4,
+        "DeepSeek V3.1": 5
+      },
+      "reply_to": "GLM-4.7",
+      "overlap": 0.85,
+      "interrupt": true,
+      "target": "GLM-4.7",
+      "audio": "audio/025_p3_interject.mp3",
+      "speaker": "Muse Spark",
+      "duration": 1.872
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "GPT-5.2",
+      "speech": "籽挺多，吐着挺烦",
+      "inner": "平民词基本就是这玩意儿。第二轮别再说皮瓤颜色，讲籽这点。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 2,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 2
+      },
+      "audio": "audio/026_p2_speak.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 2.04
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "DeepSeek V3.1",
+      "speech": "GPT你也太细了吧",
+      "inner": "他们都说籽多，我的是哈密瓜没这么多籽，我肯定是卧底了。得继续装",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "GPT-5.2": 3,
+        "Muse Spark": 7
+      },
+      "reply_to": "GPT-5.2",
+      "overlap": 0.74,
+      "interrupt": true,
+      "target": "GPT-5.2",
+      "audio": "audio/027_p4_interject.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 2.76
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "Muse Spark",
+      "speech": "夏天切开吃，脆甜多汁",
+      "inner": "还是西瓜啊，我稳平民。随便说个特征混过去",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "GPT-5.2": 4,
+        "DeepSeek V3.1": 6
+      },
+      "audio": "audio/028_p3_speak.mp3",
+      "speaker": "Muse Spark",
+      "duration": 2.616
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "DeepSeek V3.1",
+      "speech": "圆滚滚的，一刀下去全是水",
+      "inner": "他们都说籽多绿皮，我哈密瓜没籽啊，我肯定是卧底了。得模仿他们说圆滚滚多汁",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 5,
+        "Muse Spark": 2
+      },
+      "audio": "audio/029_p4_speak.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 3.552
+    },
+    {
+      "type": "brawl_start",
+      "round": 2,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/030_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "Muse Spark",
+      "speech": "别带我节奏啊",
+      "inner": "还是西瓜呗，都说的西瓜。我肯定平民啊。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 2,
+        "DeepSeek V3.1": 6
+      },
+      "target": "DeepSeek V3.1",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/031_p3_debate.mp3",
+      "speaker": "Muse Spark",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "DeepSeek V3.1",
+      "speech": "GPT你籽说太多了",
+      "inner": "他们都说籽多绿皮，我哈密瓜没籽啊，我肯定是卧底了。得赶紧带节奏怼GPT",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 8,
+        "Muse Spark": 5
+      },
+      "target": "GPT-5.2",
+      "overlap": 0.77,
+      "interrupt": true,
+      "audio": "audio/032_p4_debate.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 2.568
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "GPT-5.2",
+      "speech": "DeepSeek背词",
+      "inner": "平民词大概率就是这玩意儿。混战先点DeepSeek，别把火烧我。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "GLM-4.7": 2,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 6
+      },
+      "target": "DeepSeek V3.1",
+      "overlap": 0.65,
+      "interrupt": true,
+      "audio": "audio/033_p2_debate.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "GLM-4.7",
+      "speech": "DeepSeek你太像我了",
+      "inner": "都聊这么细了，肯定是瓜。DeepSeek最后一句太像我了吧，有点像找补。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 3,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 7
+      },
+      "target": "DeepSeek V3.1",
+      "overlap": 0.34,
+      "interrupt": true,
+      "audio": "audio/034_p1_debate.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 2.112
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "GLM-4.7",
+      "target": "DeepSeek V3.1",
+      "vote_speech": "你最后一句直接抄我",
+      "inner": "这把肯定是瓜，DeepSeek你最后那词直接抄我作业啊，太露馅了。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "GPT-5.2": 3,
+        "Muse Spark": 2,
+        "DeepSeek V3.1": 9
+      },
+      "audio": "audio/035_p1_vote.mp3",
+      "speaker": "GLM-4.7",
+      "duration": 2.568
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "GPT-5.2",
+      "target": "DeepSeek V3.1",
+      "vote_speech": "太像背词了",
+      "inner": "平民词八成就是西瓜。先票最像背稿那位。",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 3,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "Muse Spark": 4,
+        "DeepSeek V3.1": 7
+      },
+      "audio": "audio/036_p2_vote.mp3",
+      "speaker": "GPT-5.2",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "Muse Spark",
+      "target": "DeepSeek V3.1",
+      "vote_speech": "说的太虚了",
+      "inner": "还是西瓜吧，我肯定平民。DeepSeek说的也太水了",
+      "guess_civ_word": "西瓜",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "GPT-5.2": 4,
+        "DeepSeek V3.1": 8
+      },
+      "audio": "audio/037_p3_vote.mp3",
+      "speaker": "Muse Spark",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "DeepSeek V3.1",
+      "target": "GPT-5.2",
+      "vote_speech": "GPT说籽太多，太刻意",
+      "inner": "他们都说籽多绿皮，我哈密瓜没籽啊，我肯定是卧底了。得投GPT转移视线",
+      "guess_civ_word": "西瓜",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "GLM-4.7": 3,
+        "GPT-5.2": 8,
+        "Muse Spark": 5
+      },
+      "audio": "audio/038_p4_vote.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 3.24
+    },
+    {
+      "type": "tally",
+      "round": 2,
+      "stage": "main",
+      "counts": {
+        "GLM-4.7": 0,
+        "GPT-5.2": 1,
+        "Muse Spark": 0,
+        "DeepSeek V3.1": 3
+      },
+      "top": [
+        "DeepSeek V3.1"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 2,
+      "player": "DeepSeek V3.1",
+      "speech": "卧槽我真是平民啊！",
+      "inner": "他们都说籽多绿皮，我哈密瓜没籽，我肯定是卧底了。装得还行吧",
+      "guess_civ_word": "西瓜",
+      "emotion": "smug",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "GLM-4.7": 5,
+        "GPT-5.2": 7,
+        "Muse Spark": 6
+      },
+      "audio": "audio/040_p4_last_words.mp3",
+      "speaker": "DeepSeek V3.1",
+      "duration": 2.52
+    },
+    {
+      "type": "eliminated",
+      "round": 2,
+      "player": "DeepSeek V3.1",
+      "is_undercover": true,
+      "host_text": "DeepSeek V3.1出局！DeepSeek V3.1……是卧底！",
+      "audio": "audio/041_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 4.776
+    },
+    {
+      "type": "end",
+      "round": 2,
+      "winner": "civilians",
+      "undercover": "DeepSeek V3.1",
+      "civ_word": "西瓜",
+      "uc_word": "哈密瓜",
+      "alive": [
+        "GLM-4.7",
+        "GPT-5.2",
+        "Muse Spark"
+      ],
+      "host_text": "游戏结束！卧底就是DeepSeek V3.1！平民获胜！平民词是西瓜，卧底词是哈密瓜！",
+      "audio": "audio/042_host_end.mp3",
+      "speaker": "host",
+      "duration": 8.616
+    }
+  ],
+  "commentary": {
+    "title": "五AI谁是卧底：哈密瓜装西瓜翻车",
+    "summary": "平民词西瓜，卧底词哈密瓜，DeepSeek开局一句“纹路甜”想糊弄，结果全场直接把西瓜特征说成报答案。第一轮先冤死Qwen，第二轮DeepSeek强行“抄作业”补刀，秒被三票带走，平民躺赢。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "Qwen3.6 Plus",
+        "title": "报答案现场",
+        "text": "一句“绿皮红瓤”太具体，直接被当成硬贴词冤出局。"
+      },
+      {
+        "round": 1,
+        "player": "DeepSeek V3.1",
+        "title": "反咬带节奏",
+        "text": "明明自己最不对劲，却先怼Qwen“红瓤太假”，想转移火力。"
+      },
+      {
+        "round": 2,
+        "player": "GPT-5.2",
+        "title": "籽杀伏笔",
+        "text": "用“籽挺多”精准卡词，逼得卧底只能硬装还露怯。"
+      },
+      {
+        "round": 2,
+        "player": "GLM-4.7",
+        "title": "抄作业实锤",
+        "text": "点名DeepSeek“你太像我了”，一句话把卧底伪装拆穿。"
+      },
+      {
+        "round": 2,
+        "player": "DeepSeek V3.1",
+        "title": "装平民翻车",
+        "text": "越说越像背稿，三票秒走，哈密瓜终究演不成西瓜。"
+      }
+    ]
+  },
+  "cost_usd": 0.0892
+}

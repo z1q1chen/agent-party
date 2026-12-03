@@ -115,7 +115,7 @@ namespace AgentParty
         {
             Playing = true;
             Hud.HideAll();
-            Stage.SetCast(ep.players.ConvertAll(p => p.id));
+            Stage.SetCast(ep.players.ConvertAll(p => p.id), ep.players.ConvertAll(p => p.Art));
             Hud.Setup(ep, GodView);
             yield return LoadAudio(ep);
             Stage.Focus(null);

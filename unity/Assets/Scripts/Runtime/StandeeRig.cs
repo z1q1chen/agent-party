@@ -40,18 +40,19 @@ namespace AgentParty
         static Material SpriteMat => _spriteMat ? _spriteMat : (_spriteMat = Resources.Load<Material>("Materials/Sprite"));
 
         // ------------------------------------------------------------------ build
-        public static StandeeRig Build(string id, Transform parent, Camera cam)
+        public static StandeeRig Build(string id, Transform parent, Camera cam, string art = null)
         {
+            art = string.IsNullOrEmpty(art) ? id : art;
             var go = new GameObject("Standee " + id);
             go.transform.SetParent(parent, false);
             var r = go.AddComponent<StandeeRig>();
             r.Id = id;
             r._cam = cam;
-            r.Color = CharacterLibrary.ColorOf(id);
-            r._front = Resources.Load<Sprite>($"Sprites/{id}/front");
-            r._turn = Resources.Load<Sprite>($"Sprites/{id}/turn") ?? r._front;
-            r._down = Resources.Load<Sprite>($"Sprites/{id}/down") ?? r._front;
-            r._up = Resources.Load<Sprite>($"Sprites/{id}/up") ?? r._front;
+            r.Color = CharacterLibrary.ColorOf(art);
+            r._front = Resources.Load<Sprite>($"Sprites/{art}/front");
+            r._turn = Resources.Load<Sprite>($"Sprites/{art}/turn") ?? r._front;
+            r._down = Resources.Load<Sprite>($"Sprites/{art}/down") ?? r._front;
+            r._up = Resources.Load<Sprite>($"Sprites/{art}/up") ?? r._front;
             if (!r._front) r._front = r._turn = r._down = r._up = Fallback(r.Color);
 
             r._beam = MakeSprite("Beam", go.transform, BeamSprite, new Color(1f, 0.95f, 0.8f, 0f), -2);

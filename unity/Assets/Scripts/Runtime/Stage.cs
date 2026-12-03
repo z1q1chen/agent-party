@@ -185,14 +185,14 @@ namespace AgentParty
         }
 
         // ------------------------------------------------------------------ cast
-        public void SetCast(IList<string> ids)
+        public void SetCast(IList<string> ids, IList<string> art = null)
         {
             foreach (var r in Order) Destroy(r.gameObject);
             Rigs.Clear();
             Order.Clear();
             for (int i = 0; i < ids.Count; i++)
             {
-                var rig = StandeeRig.Build(ids[i], _charRoot, Cam);
+                var rig = StandeeRig.Build(ids[i], _charRoot, Cam, art != null ? art[i] : null);
                 float k = i - (ids.Count - 1) / 2f;
                 // outer contestants sit a touch higher/further back: a gentle arc
                 var home = new Vector3(k * 1.22f, 0.05f * k * k, 0.25f * k * k);

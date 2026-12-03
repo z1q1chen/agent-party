@@ -72,6 +72,9 @@ async def run(game_path, force):
     audio_dir.mkdir(exist_ok=True)
     first_round = min((e["round"] for e in game["events"] if e["type"] == "round_start"), default=1)
     seat = {p["id"]: p["seat"] for p in game["players"]}
+    # voices.json is keyed by the seat's character (stage art), so a model-named player keeps its old voice
+    vkey = {p["id"]: p.get("character") or p["id"] for p in game["players"]}
+    vkey["host"] = "host"
     sem = asyncio.Semaphore(4)
     jobs = []
     for i, e in enumerate(game["events"]):
@@ -84,7 +87,7 @@ async def run(game_path, force):
         e["audio"] = f"audio/{name}"
         e["speaker"] = who
         if force or not path.exists() or path.stat().st_size == 0:
-            jobs.append(synth(text, voices[who], path, sem))
+            jobs.append(synth(text, voices[vkey[who]], path, sem))
     await asyncio.gather(*jobs)
     for e in game["events"]:
         if "audio" in e:

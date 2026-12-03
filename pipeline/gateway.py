@@ -56,7 +56,7 @@ def credits_used():
         return None
 
 
-def chat(model, messages, temperature=0.9, max_tokens=6000, json_mode=True, retries=4):
+def chat(model, messages, temperature=0.9, max_tokens=6000, json_mode=True, retries=7):
     body = {"model": model, "messages": messages, "temperature": temperature,
             "max_tokens": max_tokens}
     # banter doesn't need deep reasoning: thinking tokens were most of the bill

@@ -133,7 +133,9 @@ namespace AgentParty
                 stripe.rectTransform.Anchor(new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, -10), Vector2.zero);
                 p.name = UI.Text(p.root, "Name", pi.id, 40, Color.white, TextAlignmentOptions.Top);
                 p.name.rectTransform.Anchor(Vector2.zero, Vector2.one, Vector2.zero, new Vector2(0, -14));
-                p.model = UI.Text(p.root, "Model", $"{pi.brand}\n<size=70%>{pi.ShortModel}</size>", 22, new Color(1, 1, 1, 0.7f), TextAlignmentOptions.Bottom);
+                p.name.textWrappingMode = TextWrappingModes.NoWrap;
+                p.name.enableAutoSizing = true; p.name.fontSizeMin = 20; p.name.fontSizeMax = 40;
+                p.model = UI.Text(p.root, "Model", $"<size=70%>{pi.ShortModel}</size>", 22, new Color(1, 1, 1, 0.7f), TextAlignmentOptions.Bottom);
                 p.model.rectTransform.Anchor(Vector2.zero, Vector2.one, new Vector2(2, 6), new Vector2(-2, 0));
                 p.model.lineSpacing = -20;
 

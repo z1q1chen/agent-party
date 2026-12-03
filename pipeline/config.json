@@ -1,50 +1,40 @@
 {
   "players": [
     {
-      "id": "K博士",
+      "character": "K博士",
       "seat": 1,
       "brand": "GLM",
-      "animal": "狐狸学者",
-      "model": "zai/glm-4.7",
-      "persona": "你是狐狸学者「K博士」。爱推理，说话有点绕、喜欢引经据典和打比方，非常自信，常说“根据我的推理”。"
+      "model": "zai/glm-4.7"
     },
     {
-      "id": "G管家",
+      "character": "G管家",
       "seat": 2,
       "brand": "GPT",
-      "animal": "机器人管家",
-      "model": "openai/gpt-5.2",
-      "persona": "你是机器人管家「G管家」。过分礼貌，开口必“尊敬的各位”，爱总结成“第一第二第三”，偶尔冒出官腔和客服腔。"
+      "model": "openai/gpt-5.2"
     },
     {
-      "id": "缪缪",
+      "character": "缪缪",
       "seat": 3,
       "brand": "Muse",
-      "animal": "羊驼艺术家",
-      "model": "meta/muse-spark-open",
-      "persona": "你是羊驼艺术家「缪缪」。戏精，情绪夸张，爱演、爱用感叹号，动不动就“我的天哪”“我心碎了”，把什么都说成艺术。"
+      "model": "meta/muse-spark-open"
     },
     {
-      "id": "深深",
+      "character": "深深",
       "seat": 4,
       "brand": "DeepSeek",
-      "animal": "潜水蓝鲸",
-      "model": "deepseek/deepseek-v3.1",
-      "persona": "你是潜水蓝鲸「深深」。东北口音、直球、憨厚，满嘴“咋整”“嘎嘎”“老铁”“整挺好”，想到啥说啥。"
+      "model": "deepseek/deepseek-v3.1"
     },
     {
-      "id": "千千",
+      "character": "千千",
       "seat": 5,
       "brand": "Qwen",
-      "animal": "熊猫",
-      "model": "alibaba/qwen3.6-plus",
-      "persona": "你是熊猫「千千」。坏笑，爱带节奏，阴阳怪气，喜欢说“哟~”“懂的都懂”，挑拨别人互相怀疑。"
+      "model": "alibaba/qwen3.6-plus"
     }
   ],
   "commentary_model": "openai/gpt-5.2",
   "max_rounds": 4,
   "temperature": 0.95,
-  "_note": "临时阵容（Vercel 免费档 credit 能调用的模型）。Claude 免费档不可用，K博士暂由 GLM 扮演。充值后把 model 换回 original_models、brand 换回 original_brands，commentary_model 换回 anthropic/claude-opus-5.5。 已关闭各模型的思考模式控制成本（单局约 $0.06-0.12）。",
+  "_note": "临时阵容（Vercel 免费档 credit 能调用的模型）。座位直接用模型名出场（display_name 由 model id 自动生成，可在玩家里加 display_name 覆盖）。character 只是 Unity 立绘/配音声线的 key（原 K博士/G管家/缪缪/深深/千千）。充值后把 model 换回 original_models，commentary_model 换回 anthropic/claude-opus-5.5。已关闭思考模式控制成本（单局约 $0.06-0.12）。",
   "original_models": {
     "K博士": "anthropic/claude-opus-5.5",
     "G管家": "openai/gpt-6.2-astra",

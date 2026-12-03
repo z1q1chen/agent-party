@@ -42,8 +42,11 @@ namespace AgentParty
 
     public class PlayerInfo
     {
-        public string id, brand, animal, model, word;
+        public string id, display_name, character, brand, animal, model, word;
         public int seat;
+
+        /// <summary>Stage art / colour key; older episodes used the character name as the id.</summary>
+        public string Art => string.IsNullOrEmpty(character) ? id : character;
 
         public string ShortModel => string.IsNullOrEmpty(model) ? brand : model.Substring(model.IndexOf('/') + 1);
     }
