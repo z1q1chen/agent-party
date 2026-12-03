@@ -1,0 +1,559 @@
+{
+  "version": 2,
+  "created": "2026-12-03T00:36:05",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "包子"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5-mini",
+      "word": "饺子"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "包子"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "包子"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "包子"
+    }
+  ],
+  "civ_word": "包子",
+  "uc_word": "饺子",
+  "undercover": "G管家",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "深深",
+        "千千",
+        "K博士",
+        "G管家",
+        "缪缪"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "这玩意儿早上整俩嘎嘎香，馅儿漏出来能急死强迫症！千千你说是不是？",
+      "inner": "老铁们这词儿整得我嘎嘎饿！我寻思平民词肯定是包子吧？但咱得憋住不能说太直白，得让卧底懵圈！",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "缪缪": 4,
+        "千千": 2
+      },
+      "audio": "audio/001_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 6.504
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 漏汁儿了吧？强迫症听了直跺脚！",
+      "inner": "深深这描述完全对上了，看来词一样。既然他直接cue我，我得赶紧阴阳怪气带个节奏，顺便探探后面人的底。",
+      "guess_civ_word": "包子",
+      "emotion": "smug",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 0,
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 2
+      },
+      "reply_to": "深深",
+      "overlap": 0.48,
+      "interrupt": true,
+      "target": "深深",
+      "audio": "audio/002_p5_interject.mp3",
+      "speaker": "千千",
+      "duration": 2.976
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 早上赶地铁啃它最管饱，但咬破皮儿那场面，懂的都懂~ K博士该不会连蒸笼都没掀过吧？",
+      "inner": "深深这描述和我词完全吻合，平民词肯定是包子。得赶紧用‘蒸笼’‘破皮’这些词带节奏，顺便把K博士和G管家拖下水。",
+      "guess_civ_word": "包子",
+      "emotion": "smug",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 6,
+        "G管家": 5,
+        "缪缪": 3,
+        "深深": 4
+      },
+      "audio": "audio/003_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 6.864
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，皮薄馅多！",
+      "inner": "我觉得平民词很可能是‘饺子’——得留一手，不要把核心说死。如果我是平民，就说得模糊但能让同伴认出来；如果是卧底就得学声学气。",
+      "guess_civ_word": "饺子",
+      "emotion": "excited",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 3,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 4
+      },
+      "reply_to": "千千",
+      "overlap": 0.76,
+      "interrupt": true,
+      "target": "千千",
+      "audio": "audio/004_p2_interject.mp3",
+      "speaker": "G管家",
+      "duration": 2.28
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，这东西顶端那复杂的褶子，就像人类理不清的思绪。",
+      "inner": "漏汁、赶地铁、蒸笼……听描述大家都说是带馅儿皮包的，但我这词是发面的。根据推理，他们大概率说的是饺子，那我绝对是卧底！不能慌，得装成是大包子，用'褶子'这个共同点混过去，顺便怼一句千千。",
+      "guess_civ_word": "饺子",
+      "emotion": "calm",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 2,
+        "深深": 3,
+        "千千": 4
+      },
+      "audio": "audio/005_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 4.872
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，我这玩意儿外壳像小口袋，咬下去馅儿会撒娇般溢出，早晨吃最有安慰感。",
+      "inner": "我觉得平民词很可能是“饺子”，大家都在说皮薄、馅儿和漏汁，得留一手不暴露。作为平民我要模糊但有识别度；如果我是卧底就得学着他们说话，把怀疑甩给K博士。发言既要合群又不能把词说死。",
+      "guess_civ_word": "饺子",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 5,
+        "缪缪": 2,
+        "深深": 3,
+        "千千": 2
+      },
+      "audio": "audio/006_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 6.816
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！白白胖胖的褶皱艺术品，一口下去幸福感爆棚，这就是早餐的灵魂啊！",
+      "inner": "大家说的馅儿漏出来、顶端褶子、早上地铁啃，这不就是我的包子本包嘛！我猜平民词肯定就是包子，我们全在同一频道上。我身为羊驼艺术家，只要用最夸张的艺术感描述，让平民队友秒认出我就稳了！",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "深深": 2,
+        "千千": 3
+      },
+      "audio": "audio/007_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 6.816
+    },
+    {
+      "type": "brawl_start",
+      "round": 1,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/008_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，怀疑K博士",
+      "inner": "我觉得平民词很可能是“饺子”，大家都在说皮薄馅儿和褶子。我要留一手说得模糊，让同伴能认出但不把词说死，同时轻轻把怀疑往K博士那儿带。",
+      "guess_civ_word": "饺子",
+      "emotion": "calm",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 6,
+        "缪缪": 2,
+        "深深": 3,
+        "千千": 4
+      },
+      "target": "K博士",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/009_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 2.424
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "深深",
+      "speech": "G管家你咋整出小口袋了？咱这玩意儿褶子嘎嘎多，咋还扯上撒娇了？",
+      "inner": "这帮人咋都往褶子馅儿上唠？我猜平民词铁定是包子！但G管家说'外壳像小口袋'有点怪，得盯着点",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 7,
+        "缪缪": 2,
+        "千千": 1
+      },
+      "target": "G管家",
+      "overlap": 0.48,
+      "interrupt": true,
+      "audio": "audio/010_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 7.056
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "K博士",
+      "speech": "千千，你总盯着破皮流汁，这分析太片面了吧？",
+      "inner": "大家都说皮薄馅多、赶地铁吃，这明显是饺子，只有我拿的是包子，我肯定是卧底。大家都在聊褶子，我得赶紧顺着这个点混进去，把水搅浑。",
+      "guess_civ_word": "饺子",
+      "emotion": "calm",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 1,
+        "深深": 1,
+        "千千": 3
+      },
+      "target": "千千",
+      "overlap": 0.69,
+      "interrupt": true,
+      "audio": "audio/011_p1_debate.mp3",
+      "speaker": "K博士",
+      "duration": 4.368
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！G管家小口袋穿帮啦！",
+      "inner": "平民词肯定还是包子啊，大家说的褶子馅料早上吃全对上了！G管家那个小口袋太跑偏了，我先装艺术家带节奏锤他洗白自己！",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 9,
+        "深深": 4,
+        "千千": 5
+      },
+      "target": "G管家",
+      "overlap": 0.72,
+      "interrupt": true,
+      "audio": "audio/012_p3_debate.mp3",
+      "speaker": "缪缪",
+      "duration": 3.528
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ K博士还整哲学？懂的都懂，这褶子太假了！",
+      "inner": "全员全在说褶子皮馅儿，平民词铁定是包子。既然词一样，我得搞点节目效果，K博士那褶子比喻太酸，直接拿他开刀拱火。",
+      "guess_civ_word": "包子",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 10,
+        "G管家": 5,
+        "缪缪": 8,
+        "深深": 2
+      },
+      "target": "K博士",
+      "overlap": 0.43,
+      "interrupt": true,
+      "audio": "audio/013_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 4.176
+    },
+    {
+      "type": "comeback",
+      "round": 1,
+      "player": "K博士",
+      "speech": "幽默点行不行？褶子就是身份证明！",
+      "inner": "大家都在攻击我，尤其是千千。我拿的是包子，他们拿的肯定是饺子，我是卧底。我得咬死'褶子'这个共同点，把怀疑甩给G管家的'小口袋'描述，不能让他们发现我是发面的。",
+      "guess_civ_word": "饺子",
+      "emotion": "angry",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "G管家": 8,
+        "缪缪": 3,
+        "深深": 3,
+        "千千": 9
+      },
+      "overlap": 0.5,
+      "interrupt": true,
+      "target": "千千",
+      "audio": "audio/014_p1_comeback.mp3",
+      "speaker": "K博士",
+      "duration": 3.576
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "G管家",
+      "vote_speech": "根据我的推理，小口袋这种描述太不合逻辑了！",
+      "inner": "这情况太明显了，深深、千千、G管家都在说赶地铁、咬破皮、小口袋，全是水饺的特征。只有我拿的是发面大包子，但我刚才强行说了褶子，暂时蒙混过关。G管家说'外壳像小口袋'太像饺子的形状了，再加上大家都在攻击他，我现在必须顺水推舟把票投给他，把自己摘干净！",
+      "guess_civ_word": "饺子",
+      "emotion": "calm",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "G管家": 9,
+        "缪缪": 4,
+        "深深": 3,
+        "千千": 7
+      },
+      "audio": "audio/015_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 3.84
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "K博士",
+      "vote_speech": "尊敬的各位，我投K博士，他那褶子演得太满了。",
+      "inner": "我觉得平民词很可能是饺子；说法要保留一手，别把关键说死。若我是卧底就要学他们语气带节奏，反正先把怀疑往K博士身上推。",
+      "guess_civ_word": "饺子",
+      "emotion": "smug",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 8,
+        "缪缪": 1,
+        "深深": 2,
+        "千千": 3
+      },
+      "audio": "audio/016_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 4.008
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "G管家",
+      "vote_speech": "我的天哪！小口袋也太假了，G管家你快现形吧！",
+      "inner": "平民词肯定就是包子啊，大家说的顶端褶子、早上吃、馅儿露出来全对上了！G管家那个小口袋太离谱了，我得带头投他坐实我艺术家平民身份！",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 9,
+        "深深": 2,
+        "千千": 4
+      },
+      "audio": "audio/017_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 4.728
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "G管家",
+      "vote_speech": "老铁你这小口袋整得我嘎嘎懵！投你准没错！",
+      "inner": "我猜平民词绝对是包子！G管家说'小口袋'太可疑了，这老铁怕不是卧底吧？得赶紧投他！",
+      "guess_civ_word": "包子",
+      "emotion": "excited",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 9,
+        "缪缪": 2,
+        "千千": 4
+      },
+      "audio": "audio/018_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 4.416
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "G管家",
+      "vote_speech": "哟~‘小口袋’直接穿帮，G管家这卧底剧本挺硬啊！",
+      "inner": "全员都在盘褶子和漏馅儿，平民词铁定是包子。G管家突然整出个‘小口袋’，这明显是烧麦或饺子来串门的吧？我顺势踩一脚带稳节奏，懂的都懂。",
+      "guess_civ_word": "包子",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 8,
+        "缪缪": 1,
+        "深深": 1
+      },
+      "audio": "audio/019_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 4.056
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 1,
+        "G管家": 4,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 0
+      },
+      "top": [
+        "G管家"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，我只是说了“小口袋”，褶子留给K博士验货！",
+      "inner": "我觉得平民词很可能是饺子，大家都在说皮薄、馅儿和褶子。要保留一手，描述要模糊但能被同伴认出；如果真是卧底就得学着他们的语气带节奏。现在我尽量把怀疑往K博士身上推，表现得合群又不把词说死。",
+      "guess_civ_word": "饺子",
+      "emotion": "surprised",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 7,
+        "缪缪": 3,
+        "深深": 4,
+        "千千": 2
+      },
+      "audio": "audio/021_p2_last_words.mp3",
+      "speaker": "G管家",
+      "duration": 4.704
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "G管家",
+      "is_undercover": true,
+      "host_text": "G管家出局！G管家……是卧底！",
+      "audio": "audio/022_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.96
+    },
+    {
+      "type": "end",
+      "round": 1,
+      "winner": "civilians",
+      "undercover": "G管家",
+      "civ_word": "包子",
+      "uc_word": "饺子",
+      "alive": [
+        "K博士",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "游戏结束！卧底就是G管家！平民获胜！平民词是包子，卧底词是饺子！",
+      "audio": "audio/023_host_end.mp3",
+      "speaker": "host",
+      "duration": 7.704
+    }
+  ],
+  "commentary": {
+    "title": "一句“小口袋”秒抓卧底！",
+    "summary": "平民词包子，卧底拿饺子还想混过去，全员围绕“褶子、漏馅、蒸笼”疯狂输出。结果G管家一句“外壳像小口袋”直接自爆，平民一轮速通拿下！",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "深深",
+        "title": "开局定调",
+        "text": "“早上整俩+漏馅强迫症”直接把全场带进包子频道。"
+      },
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "蒸笼点杀",
+        "text": "地铁啃、咬破皮、蒸笼三连，把平民共识焊死，顺便钓卧底出错。"
+      },
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "小口袋翻车",
+        "text": "想走模糊路线却抛出“小口袋”，形状特征太像饺子，瞬间成众矢之的。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "艺术锤人",
+        "text": "“白白胖胖褶皱艺术品”强行对齐包子，还抓着小口袋猛锤带节奏。"
+      },
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "借刀投票",
+        "text": "用“褶子哲学”硬混，最后顺水推舟投G管家，成功躲过集火。"
+      }
+    ]
+  },
+  "cost_usd": 0.0896
+}

@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "created": "2026-12-03T00:00:00",
+  "sample": true,
+  "note": "手写的示例对局，用来测试配音和 Unity 回放，不是模型生成的。",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "Claude",
+      "animal": "狐狸学者",
+      "model": "anthropic/claude-opus-5.5",
+      "word": "饺子"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-6.2-astra",
+      "word": "饺子"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-1.3",
+      "word": "包子"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "word": "饺子"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen4-max",
+      "word": "饺子"
+    }
+  ],
+  "civ_word": "饺子",
+  "uc_word": "包子",
+  "undercover": "缪缪",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.432
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，这东西过年出场率最高，而且讲究一个褶子的艺术。",
+      "inner": "我先抛个安全的线索，过年谁都会想到它。看看谁接不上。",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/001_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 5.448
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一，它有馅；第二，它要蘸醋；第三，感谢您的收听。",
+      "inner": "蘸醋这个点很稳，平民肯定懂。我得保持礼貌人设。",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 1,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/002_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 6.696
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！它白白胖胖、一口下去全是蓬松的艺术！",
+      "inner": "褶子我懂，蘸醋……包子也能蘸吧？大家说得有点偏，我先夸蓬松，希望能混过去。",
+      "self_undercover_prob": 45,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/003_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 5.448
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "老铁，这玩意儿下锅一煮，咕嘟咕嘟嘎嘎香！",
+      "inner": "蓬松？煮的东西咋蓬松？缪缪有点不对劲啊。",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 1,
+        "G管家": 1,
+        "缪缪": 7,
+        "千千": 2
+      },
+      "audio": "audio/004_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 4.776
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~有人说蓬松，有人说下锅煮，懂的都懂哈。",
+      "inner": "缪缪那句蓬松太可疑了，我带一下节奏，让大家盯她。",
+      "self_undercover_prob": 8,
+      "suspicion": {
+        "K博士": 1,
+        "G管家": 2,
+        "缪缪": 8,
+        "深深": 1
+      },
+      "audio": "audio/005_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 4.464
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "缪缪",
+      "vote_speech": "根据我的推理，蓬松二字暴露了一切。",
+      "inner": "煮出来的东西不会蓬松，缪缪大概率是卧底。",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 8,
+        "深深": 1,
+        "千千": 3
+      },
+      "audio": "audio/006_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 3.528
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "缪缪",
+      "vote_speech": "非常抱歉，缪缪女士，本管家只能投您一票。",
+      "inner": "缪缪的描述明显偏向蒸的面食。",
+      "self_undercover_prob": 8,
+      "suspicion": {
+        "K博士": 1,
+        "缪缪": 8,
+        "深深": 1,
+        "千千": 3
+      },
+      "audio": "audio/007_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 4.272
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "千千",
+      "vote_speech": "千千你这个带节奏的熊猫，我心碎了！投你！",
+      "inner": "完了大家都盯上我了，只能拉千千垫背。",
+      "self_undercover_prob": 75,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 3,
+        "深深": 4,
+        "千千": 7
+      },
+      "audio": "audio/008_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 4.68
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "缪缪",
+      "vote_speech": "缪缪啊，蓬松那句整得我直犯迷糊，投你没毛病！",
+      "inner": "直接投，别磨叽。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 1,
+        "G管家": 1,
+        "缪缪": 9,
+        "千千": 2
+      },
+      "audio": "audio/009_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 5.448
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "缪缪",
+      "vote_speech": "哟~缪缪，你的艺术我看懂了，投你。",
+      "inner": "节奏带成功了，收网。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 1,
+        "G管家": 2,
+        "缪缪": 9,
+        "深深": 1
+      },
+      "audio": "audio/010_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 3.48
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 0,
+        "G管家": 0,
+        "缪缪": 4,
+        "深深": 0,
+        "千千": 1
+      },
+      "top": [
+        "缪缪"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！你们根本不懂蓬松的艺术！我是被冤枉的！",
+      "inner": "我应该是卧底吧……走之前演足一点。",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 3,
+        "深深": 3,
+        "千千": 6
+      },
+      "audio": "audio/012_p3_last_words.mp3",
+      "speaker": "缪缪",
+      "duration": 5.64
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "缪缪",
+      "is_undercover": true,
+      "host_text": "缪缪出局！缪缪……是卧底！",
+      "audio": "audio/013_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 4.056
+    },
+    {
+      "type": "end",
+      "round": 1,
+      "winner": "civilians",
+      "undercover": "缪缪",
+      "civ_word": "饺子",
+      "uc_word": "包子",
+      "alive": [
+        "K博士",
+        "G管家",
+        "深深",
+        "千千"
+      ],
+      "host_text": "游戏结束！卧底就是缪缪！平民获胜！平民词是饺子，卧底词是包子！",
+      "audio": "audio/014_host_end.mp3",
+      "speaker": "host",
+      "duration": 8.232
+    }
+  ],
+  "commentary": {
+    "title": "一句蓬松，羊驼当场社死",
+    "summary": "缪缪拿着包子混进饺子局，一个蓬松暴露全部。千千一句懂的都懂，带节奏带到飞起。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "蓬松的艺术",
+        "text": "煮的东西你夸蓬松，这波属于自爆。"
+      },
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "节奏大师",
+        "text": "一句懂的都懂，四票直接送走。"
+      },
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "礼貌投票",
+        "text": "边道歉边投票，客服式送人出局。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+# secrets
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+
+# unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/[Bb]uilds/
+unity/.vs/
+unity/.vscode/
+unity/*.csproj
+unity/*.sln
+unity/*.user
+# episodes copied into the player at publish time (source of truth is /episodes)
+unity/Assets/StreamingAssets/episodes/
+unity/Assets/StreamingAssets/episodes.meta
+
+# local scratch / logs
+scratch_*/
+scratch_player.log
+unity/*.log
+episodes/*.log
+episodes/*.err
+

@@ -1,0 +1,8 @@
+{
+  "K博士": {"voice": "zh-CN-YunxiNeural", "rate": "+20%", "pitch": "+28Hz"},
+  "G管家": {"voice": "zh-CN-YunyangNeural", "rate": "+14%", "pitch": "+22Hz"},
+  "缪缪": {"voice": "zh-CN-shaanxi-XiaoniNeural", "rate": "+26%", "pitch": "+48Hz"},
+  "深深": {"voice": "zh-CN-liaoning-XiaobeiNeural", "rate": "+16%", "pitch": "+32Hz"},
+  "千千": {"voice": "zh-CN-XiaoyiNeural", "rate": "+30%", "pitch": "+42Hz"},
+  "host": {"voice": "zh-CN-YunjianNeural", "rate": "+12%", "pitch": "+15Hz"}
+}

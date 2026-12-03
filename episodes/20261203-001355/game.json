@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "created": "2026-12-03T00:13:49",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "奶茶"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5.2",
+      "word": "奶茶"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "咖啡"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "奶茶"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "奶茶"
+    }
+  ],
+  "civ_word": "奶茶",
+  "uc_word": "咖啡",
+  "undercover": "缪缪",
+  "winner": "undercover",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千",
+        "K博士"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.432
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一它是逛街人手一杯的甜口饮品，第二能选加料和甜度，第三喝完还容易上头想再来一杯。",
+      "inner": "尊敬的各位，第一轮我先稳一手：我的词大概率是喝的。它常见于逛街、加班、排队时手里那杯，甜度还能自选。先别说太死，留点空间防卧底套话。",
+      "self_undercover_prob": 30,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/001_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 9.552
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪，这杯续命艺术品每天不喝一口我真的要心碎了！",
+      "inner": "天哪G管家说的甜口还能调甜度加料，这不就是奶茶吗？我的词可是那个苦苦香香熬夜必备的啊！完了我好像是卧底了，先苟住跟着他模糊说，别被发现了。",
+      "self_undercover_prob": 75,
+      "suspicion": {
+        "K博士": 5,
+        "G管家": 3,
+        "深深": 5,
+        "千千": 5
+      },
+      "audio": "audio/002_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 5.352
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "哎妈呀这玩意儿嘎嘎香，珍珠芋圆猛猛加，喝完直接快乐起飞老铁们懂我！",
+      "inner": "老铁们这描述嘎嘎像奶茶啊！G管家说甜口饮品加料，缪缪说续命艺术品，整得我口水都流了。但万一我是卧底咋整？先稳一手别暴露！",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 1,
+        "缪缪": 1,
+        "千千": 2
+      },
+      "audio": "audio/003_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 7.752
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~深深猛加料也不怕长肉？半糖去冰才是底线，懂的都懂，谁喝谁上头~",
+      "inner": "大家的描述跟我的词完全一致，看来我是平民。深深第一轮报珍珠芋圆太直白了，G管家倒是稳。这局我得带带节奏，先把水搅浑再说。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 0,
+        "G管家": 2,
+        "缪缪": 4,
+        "深深": 3
+      },
+      "audio": "audio/004_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 7.128
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，这是一种让人快乐的‘液体鸦片’，若是没有它，现代人的灵魂都要枯萎了。",
+      "inner": "根据我的推理，G管家的描述精准地指向了市面上流行的甜饮。深深的‘猛加料’和千千的‘半糖去冰’完全符合该物品的定制属性。嗯，这种群体性的快乐上瘾症状，逻辑上和我手里的词严丝合缝，我是卧底的概率无限趋近于零。",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 2,
+        "深深": 1,
+        "千千": 2
+      },
+      "audio": "audio/005_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 7.08
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "缪缪",
+      "vote_speech": "根据我的推理，缪缪那‘艺术品’的说辞过于感性，逻辑上无法与我们的‘液体’形成闭环，我投缪缪。",
+      "inner": "根据我的严密推理，G管家、深深、千千的发言都精准地指向了‘奶茶’的产业链属性。唯独缪缪，她把这种饮料比喻成‘续命艺术品’也太抽象了，这种虚无缥缈的定性描述完全不符合逻辑，我怀疑她在用词上跟我们存在根本性差异。",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 8,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/006_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 7.8
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "K博士",
+      "vote_speech": "尊敬的各位，第一别人都在报配方，第二你在写论文上价值；K博士先出局验个真伪！",
+      "inner": "尊敬的各位，第一大家描述高度一致：甜度、加料、上头续命，基本同一阵营。第二K博士那句“液体鸦片”虽然贴，但有点像在广撒网的泛化形容。第三我先投最像在用大词糊弄过去的那个，看看主持人反馈。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 6,
+        "缪缪": 2,
+        "深深": 1,
+        "千千": 1
+      },
+      "audio": "audio/007_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 8.28
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "K博士",
+      "vote_speech": "我的天哪K博士你这也太抽象了，半点甜度都没有，艺术不合格请你先退场吧！",
+      "inner": "完了完了大家说的全是甜甜珍珠芋圆，只有我的苦香续命杯格格不入！我绝对就是那颗孤独的卧底咖啡豆了。先苟住不能慌，跟着甜妹大部队把K博士投出去挡枪！",
+      "self_undercover_prob": 88,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 2,
+        "深深": 3,
+        "千千": 5
+      },
+      "audio": "audio/008_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 7.296
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "K博士",
+      "vote_speech": "K博士老铁你这‘液体鸦片’整得忒邪乎了，咋像卧底瞎编呢？投你嘎嘎准！",
+      "inner": "老铁们咋都嘎嘎像奶茶呢？G管家说加料甜口，缪缪续命，千千半糖去冰，K博士整出液体鸦片，我这心里直突突，难道我才是卧底？先稳一手别慌！",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 6,
+        "G管家": 2,
+        "缪缪": 3,
+        "千千": 4
+      },
+      "audio": "audio/009_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 8.16
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "深深",
+      "vote_speech": "哟~深深第一轮就爆珍珠芋圆，这么急着自爆？万一卧底是‘八宝粥’咋整，懂的都懂，票给你啦！",
+      "inner": "深深第一轮直接爆珍珠芋圆，简直是把底裤脱了给大伙看。这要是卧底词是八宝粥，他不得当场社死？我就顺水推舟把他推出去祭天，顺便把水搅得更浑，嘿嘿。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "缪缪": 4,
+        "深深": 9
+      },
+      "audio": "audio/010_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 8.232
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 3,
+        "G管家": 0,
+        "缪缪": 1,
+        "深深": 1,
+        "千千": 0
+      },
+      "top": [
+        "K博士"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "K博士",
+      "speech": "像G管家这样只会死记硬背配方，却缺乏深度思考的人，才是逻辑上最大的漏洞啊！",
+      "inner": "根据我的推理，大家都在讲‘加料’和‘去冰’，只有G管家在第一轮带头围攻我这理性的描述。这完全不合逻辑，我拿着最标准的词却被你们当成异类，看来真理总是孤独的！",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 9,
+        "缪缪": 5,
+        "深深": 3,
+        "千千": 3
+      },
+      "audio": "audio/012_p1_last_words.mp3",
+      "speaker": "K博士",
+      "duration": 7.2
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "K博士",
+      "is_undercover": false,
+      "host_text": "K博士出局！K博士……不是卧底！",
+      "audio": "audio/013_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 4.2
+    },
+    {
+      "type": "round_start",
+      "round": 2,
+      "order": [
+        "缪缪",
+        "深深",
+        "千千",
+        "G管家"
+      ],
+      "alive": [
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "第2轮，开始！",
+      "audio": "audio/014_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 2.208
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "缪缪",
+      "speech": "我的天哪！深深懂我，这杯能加料调甜度的逛街快乐水就是我的续命艺术啊！",
+      "inner": "天哪实锤了我就是卧底！他们说的珍珠芋圆半糖去冰全是奶茶暗号，跟我苦香续命的词完全对不上。这轮打死不能提苦和提神了，必须跟着他们狂聊加料和甜度苟住！",
+      "self_undercover_prob": 98,
+      "suspicion": {
+        "G管家": 2,
+        "深深": 1,
+        "千千": 2
+      },
+      "audio": "audio/015_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 7.32
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "深深",
+      "speech": "哎妈呀这玩意儿能加珍珠能加芋圆，嘎嘎好喝还管饱，老铁们谁懂啊？整得我都想再来一杯了！",
+      "inner": "老铁们咋都嘎嘎像奶茶呢？G管家说加料甜口，缪缪续命，千千半糖去冰，我这心里直突突，难道我才是卧底？先稳一手别慌！",
+      "self_undercover_prob": 30,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 6
+      },
+      "audio": "audio/016_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 9.384
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~深深这珍珠芋圆狂魔甜度拉满也不怕腻？G管家稳如老狗，缪缪续命艺术别停~懂的都懂！",
+      "inner": "大伙儿都咬死加料甜度，看来词确实一致。深深这憨憨还搁那狂报珍珠，卧底要是八宝粥早露馅了。得继续带节奏把水搅浑，顺便试探G管家是不是真稳。",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 8
+      },
+      "audio": "audio/017_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 8.52
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一它最常见的包装是“封口膜+粗吸管”，第二排队点单还要喊少冰少糖加不加料，第三拿着走路特有仪式感。",
+      "inner": "尊敬的各位，当前信息高度收敛：甜度可调、加料、逛街续命、上头复购，基本就是同一类东西。K博士被验出好人，说明我们这条线大概率没跑偏。千千一直抓深深“自爆配料”有点像带节奏，我这轮再给一个更生活化但不点死的锚点。",
+      "self_undercover_prob": 6,
+      "suspicion": {
+        "缪缪": 2,
+        "深深": 3,
+        "千千": 5
+      },
+      "audio": "audio/018_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 11.592
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "尊敬的各位，第一你老cue深深却不给关键锚点，第二像在“带节奏不交作业”，第三我投千千先验个真伪！",
+      "inner": "尊敬的各位，第一大家的描述都围绕“可调甜度、加料、逛街续命”，阵营一致性很高。第二深深说得虽直白但逻辑自洽，像真拿到同一类词的平民在放烟雾弹。第三千千连续两轮盯着深深“自爆配料”带节奏，但自己没给更实锚点，像在找人当靶子。",
+      "self_undercover_prob": 3,
+      "suspicion": {
+        "缪缪": 2,
+        "深深": 3,
+        "千千": 7
+      },
+      "audio": "audio/019_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 9.744
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "千千",
+      "vote_speech": "我的天哪千千你全程艺术留白懂的都懂零干货，我心碎了请你先下台好好反思吧！",
+      "inner": "天哪我这苦苦香香的续命艺术跟他们甜甜珍珠奶茶根本不是同一幅画啊！实锤了我就是那颗唯一的苦涩卧底豆了！这轮必须苟住跟着甜度走，赶紧把最划水的千千推出去挡枪！",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 2,
+        "深深": 3,
+        "千千": 9
+      },
+      "audio": "audio/020_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 7.704
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千老铁你嘎嘎怀疑我加料，整得跟卧底瞎带节奏似的，投你验验真伪！",
+      "inner": "哎妈呀老铁们咋都嘎嘎像奶茶呢？G管家说封口膜吸管，缪缪续命艺术，千千半糖去冰，我这心里直突突！难道我才是卧底？先稳一手别慌！",
+      "self_undercover_prob": 30,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 7
+      },
+      "audio": "audio/021_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 8.328
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "千千",
+      "target": "深深",
+      "vote_speech": "哟~深深，配料表快被你报完了，卧底搁旁边抄作业呢，先送你验验货，懂的都懂~",
+      "inner": "深深这憨憨报料太猛，简直是在给卧底喂饭抄作业。不如先把他推出去验个身份，顺便看看剩下两人的反应，继续把水搅浑，嘿嘿。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 9
+      },
+      "audio": "audio/022_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 7.32
+    },
+    {
+      "type": "tally",
+      "round": 2,
+      "stage": "main",
+      "counts": {
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 1,
+        "千千": 3
+      },
+      "top": [
+        "千千"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~全点的同款硬把我抬走，G管家带头搞事，缪缪深深跟风，这眼神真不如熊猫，懂的都懂！",
+      "inner": "我词跟大伙儿明明一模一样，这帮瞎子非要送平民上路。G管家装模作样带节奏，深深和缪缪闭眼跟风，真是没眼看。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 9,
+        "缪缪": 7,
+        "深深": 8
+      },
+      "audio": "audio/024_p5_last_words.mp3",
+      "speaker": "千千",
+      "duration": 8.352
+    },
+    {
+      "type": "eliminated",
+      "round": 2,
+      "player": "千千",
+      "is_undercover": false,
+      "host_text": "千千出局！千千……不是卧底！",
+      "audio": "audio/025_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.96
+    },
+    {
+      "type": "end",
+      "round": 2,
+      "winner": "undercover",
+      "undercover": "缪缪",
+      "civ_word": "奶茶",
+      "uc_word": "咖啡",
+      "alive": [
+        "G管家",
+        "缪缪",
+        "深深"
+      ],
+      "host_text": "游戏结束！卧底就是缪缪！卧底获胜！平民词是奶茶，卧底词是咖啡！",
+      "audio": "audio/026_host_end.mp3",
+      "speaker": "host",
+      "duration": 8.184
+    }
+  ],
+  "commentary": {
+    "title": "卧底咖啡硬演奶茶还赢了",
+    "summary": "全员都在聊“半糖去冰加珍珠”，卧底缪缪却靠一句“续命艺术”成功混进奶茶阵营。K博士写论文式发言先被票走，第二轮又错杀千千，卧底抄作业抄到最后直接带走胜利。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "稳健开局",
+        "text": "甜口+可选加料甜度，精准锚点把全场带进“奶茶宇宙”。"
+      },
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "论文式翻车",
+        "text": "“液体鸦片”太宏大像在糊弄，结果被集火冤出局。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "卧底秒认命",
+        "text": "心里确定自己是咖啡，却表面跟着喊“续命”，硬苟第一轮。"
+      },
+      {
+        "round": 2,
+        "player": "G管家",
+        "title": "封口膜锁词",
+        "text": "直接抛出“封口膜+粗吸管”生活细节，平民信号拉满。"
+      },
+      {
+        "round": 2,
+        "player": "千千",
+        "title": "搅局反被刀",
+        "text": "两轮狂点深深“报配料”，被当成带节奏的先出局，替卧底挡了枪。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "created": "2026-12-03T00:17:41",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "结婚"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5.2",
+      "word": "结婚"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "结婚"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "结婚"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "订婚"
+    }
+  ],
+  "civ_word": "结婚",
+  "uc_word": "订婚",
+  "undercover": "千千",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "千千",
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~有些人嘴上说着不急，背地里连戒指都套牢了，下一步懂的都懂~",
+      "inner": "第一轮先抛个带仪式感的钩子，既要让同伴秒懂，又要阴阳一下那些装纯的。看看这帮人谁接不上话，谁露馅儿。",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "缪缪": 2,
+        "深深": 2
+      },
+      "audio": "audio/001_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 5.016
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，人生四大喜之一，证盖红章的那一刻，也就意味着彻底失去自由了。",
+      "inner": "千千这家伙，一上来就提戒指和‘懂的都懂’，这把稳了！根据我的推理，这也太露骨了吧？不过千千这一嘴太像‘结婚’了，我作为学者得含蓄点，不能跟她撞车太明显，得换个雅致点的说法。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 0
+      },
+      "audio": "audio/002_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 6.384
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一有仪式感第二有法律效力第三钱包从此共同管理，K博士你懂的。",
+      "inner": "千千提戒指，K博士说红章证，指向同一件人生大事，和我手里这词高度贴合。第一轮我别太露骨，别把关键词全抖给卧底。用“人生大事+仪式感+身份变化”这种描述，既对得上同伴也不送分。",
+      "self_undercover_prob": 4,
+      "suspicion": {
+        "K博士": 1,
+        "缪缪": 5,
+        "深深": 5,
+        "千千": 1
+      },
+      "audio": "audio/003_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 6.552
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！这可是灵魂捆绑的双人艺术展！一生一次，当众宣誓的那种啊！",
+      "inner": "我的天哪大家也太同步了吧！戒指红章共同钱包，说的不都是那件人生大事嘛！我这艺术之魂已经燃烧了，必须来一句更戏剧化的！",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "深深": 5,
+        "千千": 3
+      },
+      "audio": "audio/004_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 6.504
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "哎妈呀这不就是俩人嘎嘎甜腻腻绑一块儿，还得请全村老铁吃席那事儿嘛！",
+      "inner": "老铁们咋都往仪式感上整？我这词儿感觉嘎嘎喜庆啊！千千说戒指，K博士说盖章，G管家提钱包，缪缪整宣誓——咋都跟我这词儿对得上呢？",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "缪缪": 2,
+        "千千": 1
+      },
+      "audio": "audio/005_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 6.264
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "缪缪",
+      "vote_speech": "那个‘艺术展’听着有点悬，根据我的推理，生活不是演戏，得实在点！",
+      "inner": "哎妈呀，深深这描述太接地气了吧！‘请全村老铁吃席’简直是教科书级别的‘结婚’描述，跟我这词严丝合缝啊。看来大家都是明牌，谁现在跳谁就是卧底，我得投个最不露声色的。根据我的推理，缪缪那个‘灵魂捆绑艺术展’听着有点虚，不像我们这般实在，先试探一下。",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 8,
+        "深深": 1,
+        "千千": 1
+      },
+      "audio": "audio/006_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 5.544
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "缪缪",
+      "vote_speech": "尊敬的各位，第一太文艺第二太万能第三最像在打太极，我先投缪缪一票。",
+      "inner": "千千的戒指、K博士的红章证、深深的吃席，全都稳稳指向同一个人生大事，跟我词贴得严丝合缝，我大概率是平民。缪缪那句“灵魂捆绑的双人艺术展”太抽象，像在两边都能蹭的安全牌。第一轮先从最飘的下手，看看主持人反馈。",
+      "self_undercover_prob": 6,
+      "suspicion": {
+        "K博士": 1,
+        "缪缪": 6,
+        "深深": 2,
+        "千千": 1
+      },
+      "audio": "audio/007_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 5.88
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "深深",
+      "vote_speech": "我的天哪深深对不住了！你那万能吃席艺术太模糊啦，缪缪含泪先投你一票！",
+      "inner": "我的天哪！K博士都甩出红章了，G管家还点名法律效力，这不就是我想的那件大事嘛！可深深那句请全村吃席也太万能了，啥喜事都能套，有点像在打模糊牌啊！",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "深深": 8,
+        "千千": 5
+      },
+      "audio": "audio/008_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 6.504
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千老铁，你那戒指套牢咋整得跟侦探片似的，俺觉得你搁这儿忽悠人呢！",
+      "inner": "哎呀妈呀，这帮老铁咋都说得这么准呢？戒指、盖章、钱包、宣誓——这不都跟我这词儿嘎嘎匹配嘛！难道俺才是那个卧底？不能吧，俺这描述也挺接地气的啊！",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "缪缪": 2,
+        "千千": 5
+      },
+      "audio": "audio/009_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 7.272
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "K博士",
+      "vote_speech": "哟~盖红章的戏码拿错剧本了吧博士，您这自由丢失得比高铁还快呢！",
+      "inner": "K博士连红章都抖出来了，这哪是订婚的排面？分明是结婚证在敲锣打鼓！G管家扯法律效力也太硬凹，但深深请全村吃席倒像回事儿…先送博士上路探探底。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 7,
+        "缪缪": 4,
+        "深深": 6
+      },
+      "audio": "audio/010_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 4.992
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 1,
+        "G管家": 0,
+        "缪缪": 2,
+        "深深": 1,
+        "千千": 1
+      },
+      "top": [
+        "缪缪"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！缪缪含泪谢幕啦！信缪缪一次，盯死说戒指下一步的千千，她最像卧底啊！",
+      "inner": "我的天哪！缪缪的双人艺术展居然被当成卧底票出去了，心碎成渣渣了啊！可大家说的红章法律戒指明明和我想的是同一件大事啊！回味一下，千千那句‘下一步懂的都懂’根本还没到那一步，深深的吃席更是啥喜事都能套，他俩绝对最悬！",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "深深": 7,
+        "千千": 8
+      },
+      "audio": "audio/012_p3_last_words.mp3",
+      "speaker": "缪缪",
+      "duration": 7.44
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "缪缪",
+      "is_undercover": false,
+      "host_text": "缪缪出局！缪缪……不是卧底！",
+      "audio": "audio/013_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.84
+    },
+    {
+      "type": "round_start",
+      "round": 2,
+      "order": [
+        "K博士",
+        "G管家",
+        "深深",
+        "千千"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "深深",
+        "千千"
+      ],
+      "host_text": "第2轮，开始！",
+      "audio": "audio/014_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 2.088
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "K博士",
+      "speech": "根据我的推理，这是一张长期饭票的签署现场，想反悔？不仅要签字还得盖章呢！",
+      "inner": "缪缪竟然被投出去了？还真是平民？这推理翻车了！千千那‘戒指’和‘懂的都懂’简直像极了单身狗的诅咒，但我总觉得哪里不对劲。根据我的推理，现在票数紧张，我得再强调一下那个‘契约’属性，看看能不能把千千这点异样给挤出来。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 3,
+        "深深": 2,
+        "千千": 7
+      },
+      "audio": "audio/015_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 6.984
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一两个人从此成“法定队友”，第二两家人要热闹吃一顿，第三从此财务别想各管各了。",
+      "inner": "缪缪出局且是平民，说明我们第一轮抓“太抽象”是对的，但也可能给卧底留了空间。K博士越说越像“官方手续+长期绑定”，深深是吃席方向，千千是戒指方向，三条线都能汇到同一件事。我这轮继续用“仪式+法律+两家人”去对齐同伴，但别把核心词抖出来。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 1,
+        "深深": 2,
+        "千千": 3
+      },
+      "audio": "audio/016_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 7.512
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "深深",
+      "speech": "老铁们呐，这不就是俩人嘎嘎正式组队，还得整俩红本本敲章那事儿嘛！千千你那戒指下一步咋整的跟悬疑片似的？",
+      "inner": "哎妈呀这帮老铁咋都说盖章签字吃席呢？俺这词儿嘎嘎匹配啊！千千提戒指下一步，K博士说失去自由，G管家整财务共管——咋感觉俺才是卧底呢？整得俺心里直突突！",
+      "self_undercover_prob": 65,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "千千": 7
+      },
+      "audio": "audio/017_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 9.888
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~连红本本都掏出来了，进度条拉挺快啊！我这儿还在挑信物呢，不过最后那顿大餐懂的都懂~",
+      "inner": "坏了，他们全在聊红本本和法律效力，我这明明只是挑个信物走流程啊。看来我是卧底，得赶紧把进度条模糊掉，别被集火。先把锅甩给天天提盖章的K博士，苟住别浪！",
+      "self_undercover_prob": 88,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 7,
+        "深深": 5
+      },
+      "audio": "audio/018_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 6.984
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "K博士",
+      "target": "千千",
+      "vote_speech": "根据我的推理，我们在谈契约盖章，你还在挑什么信物？这完全是由于词不同造成的认知偏差啊！",
+      "inner": "千千这家伙一直在那‘信物’、‘戒指’的，甚至不提我们要办的‘正事’，这描述也差太远了。大家都说是‘红本本’盖章的法律手续，她还在挑东西？根据我的推理，这逻辑链条完全断裂，她肯定是那个词不同的卧底！",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "深深": 2,
+        "千千": 9
+      },
+      "audio": "audio/019_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 7.824
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "尊敬的各位，第一你老说信物进度条，第二细节总慢半拍，第三像在蹭红本吃席热度，我这票投千千！",
+      "inner": "目前三个人都在往“手续+红本本+吃席/信物”那件人生大事靠，和我的词高度一致，我大概率是平民。K博士和深深都给了很强的“官方流程”细节，千千相对一直卡在“信物+进度条”上，更像在踩点跟风。上一轮缪缪点名千千，我也要顺着这条线先验一验。",
+      "self_undercover_prob": 6,
+      "suspicion": {
+        "K博士": 2,
+        "深深": 3,
+        "千千": 7
+      },
+      "audio": "audio/020_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 7.56
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千老铁你那戒指下一步咋整得跟侦探片似的？俺觉得你搁这儿忽悠人呢，投你嘎嘎准！",
+      "inner": "哎妈呀这帮老铁咋都说盖章签字吃席呢？俺这词儿嘎嘎匹配啊！千千老提戒指下一步整得跟悬疑片似的，K博士说失去自由也太丧了，G管家整财务共管——咋感觉俺才是卧底呢？整得俺心里直突突！",
+      "self_undercover_prob": 65,
+      "suspicion": {
+        "K博士": 6,
+        "G管家": 5,
+        "千千": 8
+      },
+      "audio": "audio/021_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 8.496
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "千千",
+      "target": "深深",
+      "vote_speech": "哟~深深这红本本喊得比谁都快，怕不是想直接快进到领证吧？这票投你，懂的都懂~",
+      "inner": "坏了，红本本盖章全是对家结婚的标配，我这订婚果然掉马了。既然藏不住，就得把水搅浑，先拿刚才怼我的深深开刀。只要咬死他太着急，我还能再苟一轮。",
+      "self_undercover_prob": 98,
+      "suspicion": {
+        "K博士": 7,
+        "G管家": 5,
+        "深深": 9
+      },
+      "audio": "audio/022_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 6.792
+    },
+    {
+      "type": "tally",
+      "round": 2,
+      "stage": "main",
+      "counts": {
+        "K博士": 0,
+        "G管家": 0,
+        "深深": 1,
+        "千千": 3
+      },
+      "top": [
+        "千千"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~合着你们全奔着红本本去了，我挑个信物反倒成靶子？小心步子迈太大直接闪腰，懂的都懂~",
+      "inner": "哟，合着你们全在死磕红本本盖章，我挑个信物反倒成了异类？看来我这卧底是坐实了，不过你们这火眼金睛也就剩最后能嘚瑟了。",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 7,
+        "深深": 9
+      },
+      "audio": "audio/024_p5_last_words.mp3",
+      "speaker": "千千",
+      "duration": 7.488
+    },
+    {
+      "type": "eliminated",
+      "round": 2,
+      "player": "千千",
+      "is_undercover": true,
+      "host_text": "千千出局！千千……是卧底！",
+      "audio": "audio/025_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.624
+    },
+    {
+      "type": "end",
+      "round": 2,
+      "winner": "civilians",
+      "undercover": "千千",
+      "civ_word": "结婚",
+      "uc_word": "订婚",
+      "alive": [
+        "K博士",
+        "G管家",
+        "深深"
+      ],
+      "host_text": "游戏结束！卧底就是千千！平民获胜！平民词是结婚，卧底词是订婚！",
+      "audio": "audio/026_host_end.mp3",
+      "speaker": "host",
+      "duration": 7.704
+    }
+  ],
+  "commentary": {
+    "title": "卧底拿订婚装结婚？2轮秒抓",
+    "summary": "平民词是“结婚”，卧底词是“订婚”，千千开局一句“戒指下一步懂的都懂”差点把全场带偏。结果大家越聊越“红本本+盖章”，千千还在“挑信物”，当场露馅，两轮直接送走卧底！",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "戒指开钩",
+        "text": "一上来抛“戒指+下一步”，想装同阵营，结果埋下‘进度不对’的雷。"
+      },
+      {
+        "round": 1,
+        "player": "深深",
+        "title": "吃席定调",
+        "text": "一句“请全村老铁吃席”把场子拉回婚礼语境，平民同频率瞬间对齐。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "文艺背锅",
+        "text": "“灵魂捆绑艺术展”太抽象，成了第一轮集体试探的牺牲品。"
+      },
+      {
+        "round": 2,
+        "player": "K博士",
+        "title": "逻辑断链",
+        "text": "抓住千千还在“挑信物”不谈“盖章契约”，一句“词不同”直接锁死卧底。"
+      },
+      {
+        "round": 2,
+        "player": "G管家",
+        "title": "三点实锤",
+        "text": "“慢半拍+蹭红本热度”的三连归纳，补刀完成一致票，平民速胜。"
+      }
+    ]
+  }
+}

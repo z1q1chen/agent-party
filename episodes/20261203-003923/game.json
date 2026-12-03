@@ -1,0 +1,929 @@
+{
+  "version": 2,
+  "created": "2026-12-03T00:39:15",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "火锅"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5-mini",
+      "word": "火锅"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "麻辣烫"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "火锅"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "火锅"
+    }
+  ],
+  "civ_word": "火锅",
+  "uc_word": "麻辣烫",
+  "undercover": "缪缪",
+  "winner": "undercover",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千",
+        "K博士"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，我说一句，人一到冬天就忍不住围着那口红艳艳、蒸汽扑面、能涮肉又能涮菜的大盆子坐下，热闹得很。",
+      "inner": "我猜平民词可能是那种大家围着桌子涮来涮去、汤底热腾腾的餐食；先想好如果我是卧底就贴着这个描述走，语气模仿别人，不露馅。要是我是平民就微妙提示，让同伴能联想但别太直接，留点悬念和梗。发言要有综艺感，带一点客服腔保持G管家风格。",
+      "guess_civ_word": "麻辣烫/涮肉类的那种热腾腾的锅",
+      "emotion": "calm",
+      "self_undercover_prob": 12,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 3,
+        "深深": 2,
+        "千千": 3
+      },
+      "audio": "audio/001_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 9.048
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！这就是红汤翻滚的灵魂澡堂啊，大家围坐涮万物，艺术都在咕嘟冒泡！",
+      "inner": "天哪G管家说的就是围炉涮锅啊，那平民词肯定是火锅吧！我这碗麻辣烫跟它也太像了，我完蛋了绝对是卧底...不行我要贴着火锅说，把水搅浑！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 5,
+        "G管家": 3,
+        "深深": 5,
+        "千千": 5
+      },
+      "audio": "audio/002_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 6.84
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "哎妈呀这不就是东北银的命根子吗？嘎嘎冒烟的大锅，涮点羊肉白菜粉条子，老铁们围一圈嗦啰鼻涕泡都乐呵！",
+      "inner": "老铁们这不明摆着是火锅嘛！G管家说红艳艳大盆子涮肉菜，缪缪说红汤翻滚澡堂涮万物，嘎嘎一致啊！俺得整点更埋汰的描述，别让卧底逮着机会！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "缪缪": 1,
+        "千千": 4
+      },
+      "audio": "audio/003_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 9.912
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "K博士",
+      "speech": "嗦啰鼻涕泡都乐呵？根据我的热力学推理，那是因为分子运动加速导致的幸福感指数级上升！",
+      "inner": "根据我的严密推理，G、缪、深的描述都指向了那种热气腾腾、涮煮食物的聚餐方式，平民词极大概率就是「火锅」。既然我的词也是火锅，那我应该是个平民。但我得装得深沉点，不能像他们大白话，得用我的逻辑来碾压全场。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 5
+      },
+      "reply_to": "深深",
+      "overlap": 0.71,
+      "interrupt": true,
+      "target": "深深",
+      "audio": "audio/004_p1_interject.mp3",
+      "speaker": "K博士",
+      "duration": 7.2
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 听着都流口水了！但这可是“社恐”克星，专治各种不熟，毕竟没有什么是一顿滚烫的局解决不了的，懂的都懂~",
+      "inner": "前三位说的全是红汤、涮肉、大盆子，这描述跟我手里的词严丝合缝啊。看来大家拿的都是‘火锅’，那我大概率是平民。既然这样，我就顺着他们的话说，但得带点我的风格，顺便踩一下K博士那个书呆子，显得我融入得很好。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 1,
+        "缪缪": 1,
+        "深深": 1
+      },
+      "audio": "audio/005_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 7.848
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "K博士",
+      "speech": "哼，缺乏实证的唯心主义！",
+      "inner": "根据G、缪、深的描述，以及我自身的词，这一轮绝对是「火锅』没跑了。我是平民。千千这话说得太笼统了，什么‘滚烫的局’，不像是在描述具体的食物，更像是在说某种社交活动，我得用我的逻辑给她一点小小的震撼。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 2,
+        "深深": 1,
+        "千千": 5
+      },
+      "reply_to": "千千",
+      "overlap": 0.88,
+      "interrupt": true,
+      "target": "千千",
+      "audio": "audio/006_p1_interject.mp3",
+      "speaker": "K博士",
+      "duration": 3.072
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，这是一种让无数食材在滚烫中升华的艺术，唯有真理和毛肚不可辜负！",
+      "inner": "听这几位的描述，什么‘红艳艳大盆子’、‘咕嘟冒泡’，还有深深那声‘嗦啰鼻涕泡’，逻辑链非常完整，平民词除了「火锅」不做他想。既然我的词也是火锅，那K博士我确信是平民。现在的关键是要用我这充满智慧的脑瓜子来描述，既要暗示大家我是友军，又要显得高深莫测，顺便观察一下那个说话云山雾罩的千千。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 1,
+        "深深": 1,
+        "千千": 7
+      },
+      "audio": "audio/007_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 6.72
+    },
+    {
+      "type": "brawl_start",
+      "round": 1,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/008_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，别急着指认哈，先别把锅端走——千千你笑得太明显，我怀疑你在演技培训班！",
+      "inner": "我觉得平民词就是那种大家围桌涮来涮去、汤底热腾腾的锅；如果我是卧底就继续贴着这个说法伪装，模仿语气，甩锅给最能带节奏的人。",
+      "guess_civ_word": "涮一类的热汤锅（大家围着涮菜的那种）",
+      "emotion": "smug",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "K博士": 3,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 3
+      },
+      "target": "千千",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/009_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 6.864
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "深深",
+      "speech": "K博士你搁那儿扯啥分子毛肚？就你最像卧底！咋的想用科学蒙混过关啊？",
+      "inner": "这帮老铁咋都绕着红汤大锅说事儿？俺的词也是火锅，应该没跑！但K博士整那套科学词儿贼可疑，得盯紧他！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 2,
+        "缪缪": 3,
+        "千千": 2
+      },
+      "target": "K博士",
+      "overlap": 0.4,
+      "interrupt": true,
+      "audio": "audio/010_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 7.2
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "K博士",
+      "speech": "千千，你的输入端信号太模糊，这在算法里叫无效噪音！",
+      "inner": "这逻辑太完美了，除了千千都在说具体吃法，毛肚绝配。我是平民，必须用逻辑碾压千千的模糊发言。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 9
+      },
+      "target": "千千",
+      "overlap": 0.68,
+      "interrupt": true,
+      "audio": "audio/011_p1_debate.mp3",
+      "speaker": "K博士",
+      "duration": 4.944
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "千千",
+      "speech": "K博士别装！真理能涮吗？就你话多像卧底！",
+      "inner": "大家说的红汤、涮肉、毛肚完全吻合，我肯定是平民。K博士那书呆子装什么高深，先拿他开刀立人设！",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 2
+      },
+      "target": "K博士",
+      "overlap": 0.66,
+      "interrupt": true,
+      "audio": "audio/012_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 4.152
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "深深你那味儿太冲了！东北大锅炖味儿都飘出来了，卧底别装了！",
+      "inner": "完了都说围炉涮锅！平民词肯定就是火锅啊，我麻辣烫和它不就是双胞胎！我得死死抱住火锅大腿装到底，把火烧到别人身上！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 2,
+        "深深": 7,
+        "千千": 5
+      },
+      "target": "深深",
+      "overlap": 0.91,
+      "interrupt": true,
+      "audio": "audio/013_p3_debate.mp3",
+      "speaker": "缪缪",
+      "duration": 5.232
+    },
+    {
+      "type": "comeback",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ G管家这是急眼了？我看你才是那个想甩锅的卧底吧！",
+      "inner": "平民词铁定是火锅，这帮人描述得太准了。G管家说我演技差？哼，正好借机踩他，把水搅浑。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 7,
+        "G管家": 8,
+        "缪缪": 2,
+        "深深": 3
+      },
+      "overlap": 0.56,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/014_p5_comeback.mp3",
+      "speaker": "千千",
+      "duration": 4.488
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "千千",
+      "vote_speech": "你的描述缺乏实体支撑，根据逻辑排除法，这一票投给你！",
+      "inner": "根据我的推理，G管家、缪缪和深深描述的红艳艳大盆子、咕嘟冒泡的澡堂以及东北大锅炖，特征指向性极强，平民词就是「火锅』。我的词也是火锅，所以我铁定是平民。千千描述的『滚烫的局』概念过于抽象，且在混战中反应激烈，试图用话术掩盖词义模糊的弱点，逻辑上最不指向『火锅』，嫌疑最大。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 1,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 9
+      },
+      "audio": "audio/015_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 4.776
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "尊敬的各位，我投千千——笑得太明显，演技过硬，疑点最大！",
+      "inner": "我觉得平民词可能是大家围着一口热汤，一边涮菜一边哈气吃的那种；如果我是卧底就继续贴着这个说法装熟，学着别人语气多笑，别露馅；要是平民就保持含蓄，再甩点怀疑到最会带节奏的人上。",
+      "guess_civ_word": "那种大家围着桌子热腾腾、把食材放进红汤里涮来涮去的餐食",
+      "emotion": "smug",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 3,
+        "缪缪": 2,
+        "深深": 4,
+        "千千": 7
+      },
+      "audio": "audio/016_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 4.824
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "K博士",
+      "vote_speech": "K博士你这科学怪味太出戏了，我的艺术雷达报警了！",
+      "inner": "天哪全场都在说围炉大锅涮啊平民词必定是火锅！我这个麻辣烫就是街边分装版火锅啊绝对是卧底！我得赶紧甩锅装无辜保命啊！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 3,
+        "深深": 4,
+        "千千": 6
+      },
+      "audio": "audio/017_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 4.536
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "K博士",
+      "vote_speech": "就投K博士！扯啥分子毛肚真理的，科学怪人指定是卧底！",
+      "inner": "这帮老铁全在说红汤涮菜大锅，俺的词也是火锅，稳了！但K博士整那套科学词儿太刻意，八成是卧底搁那儿硬凹！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 4
+      },
+      "audio": "audio/018_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 6.048
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "K博士",
+      "vote_speech": "哟~ K博士别扯真理了，毛肚烫老了可没处哭，全票送你出局！",
+      "inner": "全员描述严丝合缝，平民词铁定是火锅，我必是好人。K博士那书呆子满嘴分子真理，太装，先投他立威！",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 4,
+        "缪缪": 2,
+        "深深": 3
+      },
+      "audio": "audio/019_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 4.944
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 3,
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 2
+      },
+      "top": [
+        "K博士"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据逻辑，毛肚没死我死了？你们把卧底千千捧赢了，明年记得给我烧本《九型人格》检测智商！",
+      "inner": "平民词必是火锅无疑。我拿的也是火锅，竟被一群不懂逻辑的平民以理科生太啰嗦为由票死？根据博弈论推演，千千那个‘滚烫的局’描述简直毫无信息量，你们不去投她反倒操作我？这届平民智商堪忧，这锅我不背！",
+      "guess_civ_word": "火锅",
+      "emotion": "angry",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 3,
+        "千千": 10
+      },
+      "audio": "audio/021_p1_last_words.mp3",
+      "speaker": "K博士",
+      "duration": 7.536
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "K博士",
+      "is_undercover": false,
+      "host_text": "K博士出局！K博士……不是卧底！",
+      "audio": "audio/022_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.936
+    },
+    {
+      "type": "round_start",
+      "round": 2,
+      "order": [
+        "缪缪",
+        "深深",
+        "千千",
+        "G管家"
+      ],
+      "alive": [
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "第2轮，开始！",
+      "audio": "audio/023_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 2.088
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "缪缪",
+      "speech": "我的天哪！这就是大家围着咕嘟大锅，牛油红汤里七上八下涮毛肚的快乐局啊！",
+      "inner": "天哪大家还在围炉大锅聊的飞起，平民词绝对还是火锅没跑了！我这碗麻辣烫就是它的平价分身啊，我卧底实锤了...不行第二轮我得继续贴着火锅演，把水再搅浑一点！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 4,
+        "深深": 6,
+        "千千": 7
+      },
+      "audio": "audio/024_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 6.744
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "深深",
+      "speech": "缪缪你咋把毛肚涮法都秃噜出来了？卧底搁那儿记笔记呢！",
+      "inner": "缪缪这描述也太直白了！牛油红汤七上八下涮毛肚，这不就差报身份证了？俺得赶紧插嘴搅合一下，别让卧底听太明白！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 4,
+        "缪缪": 2,
+        "千千": 6
+      },
+      "reply_to": "缪缪",
+      "overlap": 0.48,
+      "interrupt": true,
+      "target": "缪缪",
+      "audio": "audio/025_p4_interject.mp3",
+      "speaker": "深深",
+      "duration": 4.872
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "深深",
+      "speech": "哎妈呀这不就是东北银冬天搂席必备吗？嘎嘎冒热气儿的大锅，涮完肉嗦筷子头都能香一跟头！千千你别光流哈喇子，赶紧整两句！",
+      "inner": "老铁们这描述全围着红汤涮菜大锅转，俺的词也是火锅，稳得一批！但缪缪咋把毛肚涮法都秃噜出来了？卧底指定搁那儿偷学呢！俺得整点埋汰话搅合搅合，别让卧底摸透底细！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 6,
+        "千千": 4
+      },
+      "audio": "audio/026_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 11.64
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "缪缪",
+      "speech": "我的天哪深深你又端大锅来了！",
+      "inner": "平民词肯定还是火锅啊大家都在围炉大锅！我这碗麻辣烫就是它的分装版我卧底锤了，得继续死抱火锅人设别露馅！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 4,
+        "深深": 7,
+        "千千": 5
+      },
+      "reply_to": "深深",
+      "overlap": 0.37,
+      "interrupt": true,
+      "target": "深深",
+      "audio": "audio/027_p3_interject.mp3",
+      "speaker": "缪缪",
+      "duration": 2.904
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~ 深深别急眼！这局讲究的是“七上八下”的默契，你那嗦筷子头的吃相，才像没见过的卧底吧？",
+      "inner": "大家说的毛肚、牛油、涮肉完全吻合，平民词铁定是火锅，我必是好人。深深居然怀疑我？哼，得赶紧撇清自己，顺便踩他一下，把锅甩回去。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 1,
+        "深深": 6
+      },
+      "audio": "audio/028_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 7.008
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，我就一句话——那种能把一群人拉到一张桌子前，汤面腾蒸汽、筷子不停舞动、气氛立刻从冷转热的那种社交神器。",
+      "inner": "我觉得平民词大概率是那种大家围着一口热腾腾、能涮肉涮菜的辣味或清汤锅；如果我是卧底就继续贴着这个说法，模仿大家语气，多笑少说细节，尽量把怀疑甩给最会带节奏的人；如果我是平民就再留一点暗示但别露底，保留综艺梗感。",
+      "guess_civ_word": "涮来涮去的热汤锅（麻辣类涮菜）",
+      "emotion": "smug",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "缪缪": 3,
+        "深深": 4,
+        "千千": 5
+      },
+      "audio": "audio/029_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 9.6
+    },
+    {
+      "type": "brawl_start",
+      "round": 2,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/030_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "深深",
+      "speech": "千千你咋光挑唆俺吃相？就你笑得贼兮兮像卧底！",
+      "inner": "老铁们全在说红汤涮菜大锅，俺的词也是火锅，指定稳了！但千千搁那儿挑唆嗦筷子头像卧底，得赶紧怼回去带节奏！",
+      "guess_civ_word": "火锅",
+      "emotion": "angry",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 8
+      },
+      "target": "千千",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/031_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 4.992
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~ G管家整得挺高大上？我看你才像没吃过的卧底！",
+      "inner": "平民词绝对是火锅，深深和缪缪描述太准了。G管家那句‘社交神器’有点虚，不如大家具体，得踩他一脚带节奏。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 8,
+        "缪缪": 2,
+        "深深": 4
+      },
+      "target": "G管家",
+      "overlap": 0.56,
+      "interrupt": true,
+      "audio": "audio/032_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 4.272
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，我得说一句——别光盯着表面笑，千千你笑得太开怀，是想把锅端走还是当场做导演？",
+      "inner": "我觉得平民词很可能是一种大家围桌子、汤汁翻滚、能涮肉涮菜的热腾腾锅；若我是卧底就继续贴着这个说法，语气学大家，别给细节，猛甩锅给最会带节奏的人；若我是平民就再含蓄一点，留个梗让同伴认出。",
+      "guess_civ_word": "涮来涮去的热腾腾锅（麻辣/清汤那类能涮肉的）",
+      "emotion": "calm",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "缪缪": 3,
+        "深深": 4,
+        "千千": 6
+      },
+      "target": "千千",
+      "overlap": 0.67,
+      "interrupt": true,
+      "audio": "audio/033_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 7.488
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "缪缪",
+      "speech": "我的天哪深深你抱着大锅不撒手太假了吧！",
+      "inner": "天哪大家还在说围炉大锅平民词绝对是火锅！我这碗麻辣烫就是它的分装双胞胎，卧底实锤了得死死贴着演把锅甩出去！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 4,
+        "深深": 9,
+        "千千": 6
+      },
+      "target": "深深",
+      "overlap": 0.55,
+      "interrupt": true,
+      "audio": "audio/034_p3_debate.mp3",
+      "speaker": "缪缪",
+      "duration": 3.744
+    },
+    {
+      "type": "comeback",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~ G管家别装！你那“社交神器”太虚，才像没吃过的卧底吧？",
+      "inner": "平民词铁定是火锅，这帮人描述得太准了。G管家和深深联手搞我？哼，得赶紧反击，把锅甩给G管家，说他太官方像卧底。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 8,
+        "缪缪": 3,
+        "深深": 6
+      },
+      "overlap": 0.57,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/035_p5_comeback.mp3",
+      "speaker": "千千",
+      "duration": 4.68
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "尊敬的各位，我投千千——笑得太开，演技反而最可疑！",
+      "inner": "我猜平民词就是能把一群人拉在一起、汤在咕嘟冒气、筷子不停的那种涮类大锅；策略是继续含蓄提示，不说细节，若我是卧底就学大家口吻，多笑少露馅，甩怀疑给最会带节奏的人。",
+      "guess_civ_word": "那种大家围着一口热腾腾、汤面冒蒸汽、能涮肉涮菜的大盆子",
+      "emotion": "smug",
+      "self_undercover_prob": 15,
+      "suspicion": {
+        "缪缪": 3,
+        "深深": 4,
+        "千千": 6
+      },
+      "audio": "audio/036_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 4.392
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "深深",
+      "vote_speech": "深深你抱着大锅演过头了！我的艺术心碎了，这一票送你！",
+      "inner": "天哪平民词肯定还是火锅啊全员围炉大锅！我这碗麻辣烫就是它的路边摊分身卧底实锤了，只能死咬火锅贴着演把深深那个抱锅狂魔推出去！",
+      "guess_civ_word": "火锅",
+      "emotion": "nervous",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "G管家": 4,
+        "深深": 9,
+        "千千": 6
+      },
+      "audio": "audio/037_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 5.064
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千你笑得太贼还挑唆俺吃相，指定是卧底！投你出局没商量！",
+      "inner": "老铁们全在说红汤涮菜大锅，俺的词也是火锅，指定稳了！千千搁那儿挑唆嗦筷子头像卧底，还笑贼兮兮的，八成是她！得赶紧投她出局！",
+      "guess_civ_word": "火锅",
+      "emotion": "excited",
+      "self_undercover_prob": 0,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 9
+      },
+      "audio": "audio/038_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 6.72
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "千千",
+      "target": "G管家",
+      "vote_speech": "哟~ G管家整得跟写公文似的，这‘社交神器’太假，投你出局没商量！",
+      "inner": "平民词铁定是火锅，大家描述太一致了。G管家那‘社交神器’太官方、太虚，不像真吃过，嫌疑最大。投他！把水搅浑，我继续装傻充愣带节奏。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "G管家": 8,
+        "缪缪": 2,
+        "深深": 4
+      },
+      "audio": "audio/039_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 5.064
+    },
+    {
+      "type": "tally",
+      "round": 2,
+      "stage": "main",
+      "counts": {
+        "G管家": 1,
+        "缪缪": 0,
+        "深深": 1,
+        "千千": 2
+      },
+      "top": [
+        "千千"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~ 投错啦！G管家那‘神器’太假，深深太粗鲁，你俩必有一卧底。我走了，坐等你们翻车，嘿嘿~",
+      "inner": "平民词绝对是火锅，我描述得没问题啊。G管家和深深这俩货联手搞我？肯定是卧底怕被识破先除异己。哼，走也要拉个垫背的。",
+      "guess_civ_word": "火锅",
+      "emotion": "smug",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "G管家": 9,
+        "缪缪": 3,
+        "深深": 8
+      },
+      "audio": "audio/041_p5_last_words.mp3",
+      "speaker": "千千",
+      "duration": 7.536
+    },
+    {
+      "type": "eliminated",
+      "round": 2,
+      "player": "千千",
+      "is_undercover": false,
+      "host_text": "千千出局！千千……不是卧底！",
+      "audio": "audio/042_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.72
+    },
+    {
+      "type": "end",
+      "round": 2,
+      "winner": "undercover",
+      "undercover": "缪缪",
+      "civ_word": "火锅",
+      "uc_word": "麻辣烫",
+      "alive": [
+        "G管家",
+        "缪缪",
+        "深深"
+      ],
+      "host_text": "游戏结束！卧底就是缪缪！卧底获胜！平民词是火锅，卧底词是麻辣烫！",
+      "audio": "audio/043_host_end.mp3",
+      "speaker": "host",
+      "duration": 7.776
+    }
+  ],
+  "commentary": {
+    "title": "卧底麻辣烫装火锅反杀",
+    "summary": "全员开局锁死“火锅”，结果卧底缪缪直接贴脸红汤毛肚，越像越安全。K博士因“分子毛肚真理”太跳被票走，千千又成背锅位，最后卧底靠搅浑战局躺赢。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "开锅定调",
+        "text": "一句“红艳艳大盆子能涮万物”把全场集体带进火锅宇宙。"
+      },
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "科学翻车",
+        "text": "“热力学+真理毛肚”输出过猛，平民被当卧底直接抬走。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "贴脸伪装",
+        "text": "明明是麻辣烫却狂蹭“围坐涮万物”，像到极致反而没人敢点。"
+      },
+      {
+        "round": 2,
+        "player": "G管家",
+        "title": "硬抓千千",
+        "text": "连续两轮盯“笑得太明显”，把平民千千送走顺便替卧底清路。"
+      },
+      {
+        "round": 2,
+        "player": "千千",
+        "title": "背锅出局",
+        "text": "一边反咬“社交神器太虚”，一边被“笑得贼兮兮”定罪，冤成全场最大梗。"
+      }
+    ]
+  },
+  "cost_usd": 0.0586
+}

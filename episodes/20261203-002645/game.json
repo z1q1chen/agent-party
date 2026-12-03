@@ -1,0 +1,951 @@
+{
+  "version": 2,
+  "created": "2026-12-03T00:26:38",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "微信"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5.2",
+      "word": "微信"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "微信"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "微信"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "QQ"
+    }
+  ],
+  "civ_word": "微信",
+  "uc_word": "QQ",
+  "undercover": "千千",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "这是现代人的‘电子器官’，这东西要是坏了，你比失恋还难受。",
+      "inner": "嗯，这词，大家都有的。跟QQ太像了。它是绿色还是橙色不重要，重要的是大家都离不开它。我得模糊点，别让那卧底猜透。根据我的推理，这是不可或缺的工具。",
+      "guess_civ_word": "QQ",
+      "emotion": "calm",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 2
+      },
+      "audio": "audio/001_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 4.776
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，它是我起床先摸、睡前最后放下的‘随身器官’，没它我直接社死。",
+      "inner": "尊敬的各位，我先推测平民词大概率是“手机”，K博士那句‘电子器官’太像了。那我这边拿到的更像是某个手机里离不开的通讯软件，八成我就是卧底。策略：描述往‘手机日常依赖’上贴，别提聊天/支付这些太软件的特征，顺便把水搅到别人身上。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 78,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 5,
+        "深深": 5,
+        "千千": 5
+      },
+      "audio": "audio/002_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 5.76
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~起床先摸？这癖好，懂的都懂~",
+      "inner": "这俩都强调起床摸、睡前放，妥妥的物理实体‘手机’吧？我拿的是QQ，卧底概率极高。得赶紧贴上去模仿语气，先阴阳怪气把水搅浑。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 4,
+        "G管家": 5,
+        "缪缪": 2,
+        "深深": 2
+      },
+      "reply_to": "G管家",
+      "overlap": 0.44,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/003_p5_interject.mp3",
+      "speaker": "千千",
+      "duration": 3.384
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！这是我贴身的艺术器官，一刻不看就心碎失联啦！",
+      "inner": "K博士和G管家说的都是电子器官、随身器官，这也太像是在说手机了吧？我拿的是微信，虽然也天天离不开但感觉对不上号。完了我八成是卧底，得赶紧跟着他们的器官梗演下去，假装我也是手机！",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 70,
+      "suspicion": {
+        "K博士": 4,
+        "G管家": 5,
+        "深深": 5,
+        "千千": 6
+      },
+      "audio": "audio/004_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 5.352
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "哎呀妈呀！这玩意儿我天天搁手里搓，没它我都不会唠嗑了，老铁们说是不是嘎嘎真实？",
+      "inner": "老铁们咋都说是器官？嘎嘎整得我懵圈了！我猜平民词是手机吧？微信搁手机里常用，但咱不能直说！得整个接地气的描述，别让卧底逮着机会！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "缪缪": 2,
+        "千千": 5
+      },
+      "audio": "audio/005_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 8.496
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，您搓的是屏吧？",
+      "inner": "我先推测平民词大概率是“手机”，大家都在说离不开、随身器官这套。那我这边更像某个装在里面的刚需工具，卧底概率偏高；对策继续贴“手机依赖”，别把功能点说太细，顺便盯着描述风格最飘的那位带一带节奏。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 1,
+        "缪缪": 4,
+        "深深": 2,
+        "千千": 3
+      },
+      "reply_to": "深深",
+      "overlap": 0.85,
+      "interrupt": true,
+      "target": "深深",
+      "audio": "audio/006_p2_interject.mp3",
+      "speaker": "G管家",
+      "duration": 2.352
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~不就是个塞满好友的电子树洞嘛，天天搁里头潜水冒泡，没它你连个乐子都找不着，懂的都懂~",
+      "inner": "这帮人句句不离摸搓屏，铁板钉钉是实体手机。我拿的QQ是软件，得赶紧往社交聊天功能上靠。用潜水冒泡糊弄过去，再阴阳怪气把水搅浑，看谁先破防。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 5,
+        "缪缪": 3,
+        "深深": 2
+      },
+      "audio": "audio/007_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 6.888
+    },
+    {
+      "type": "brawl_start",
+      "round": 1,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/008_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "深深",
+      "speech": "K博士你整个电子器官嘎哈？搁这儿演科幻片呢？",
+      "inner": "老铁们全说器官嘎嘎可疑！K博士整得最玄乎，我得先怼他带节奏！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 30,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 5,
+        "缪缪": 3,
+        "千千": 2
+      },
+      "target": "K博士",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/009_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 4.872
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "G管家",
+      "speech": "缪缪你这“艺术器官”太飘了吧？",
+      "inner": "我先推测平民词大概率是“手机”，全员都在讲随身器官和社死。我的词更像某个装在里面的刚需软件，卧底概率偏高；混战就盯“说得太飘”的人带节奏，别让我显得像软件党。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 78,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 7,
+        "深深": 3,
+        "千千": 4
+      },
+      "target": "缪缪",
+      "overlap": 0.9,
+      "interrupt": true,
+      "audio": "audio/010_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 2.472
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪千千你那树洞也太露馅了吧！",
+      "inner": "平民词肯定还是手机吧，千千那句塞满好友的树洞也太像我的微信了，她是不是也露馅了？我得赶紧装成手机派把火甩给她！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "深深": 4,
+        "千千": 9
+      },
+      "target": "千千",
+      "overlap": 0.48,
+      "interrupt": true,
+      "audio": "audio/011_p3_debate.mp3",
+      "speaker": "缪缪",
+      "duration": 3.456
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~深深搓那么猛，G管家绝对偷摸，懂的都懂~",
+      "inner": "全在说实体硬件，我拿的却是软件，卧底实锤了。必须阴阳怪气甩锅给G管家，把水搅浑保命。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 7,
+        "G管家": 8,
+        "缪缪": 5,
+        "深深": 6
+      },
+      "target": "G管家",
+      "overlap": 0.67,
+      "interrupt": true,
+      "audio": "audio/012_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 4.176
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "K博士",
+      "speech": "缪缪心碎失联？这词用得稍显生硬哦。",
+      "inner": "依旧坚信那是QQ。深深这搓法也太写实了，有点内味。千千说潜水冒泡，这可是QQ的招牌功能，微信没人这么说话吧？根据我的推理，这两人问题不大。",
+      "guess_civ_word": "QQ",
+      "emotion": "calm",
+      "self_undercover_prob": 80,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 6,
+        "深深": 1,
+        "千千": 2
+      },
+      "target": "缪缪",
+      "overlap": 0.33,
+      "interrupt": true,
+      "audio": "audio/013_p1_debate.mp3",
+      "speaker": "K博士",
+      "duration": 3.984
+    },
+    {
+      "type": "comeback",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！我的艺术器官哪里飘了啊！",
+      "inner": "平民词肯定是手机啊全在说随身器官！我拿微信也太危险了肯定是卧底，得死死贴着手机演，把火甩给千千才行！",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 88,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "深深": 5,
+        "千千": 8
+      },
+      "overlap": 0.58,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/014_p3_comeback.mp3",
+      "speaker": "缪缪",
+      "duration": 3.792
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "缪缪",
+      "vote_speech": "艺术器官太抽象，根据推理，你嫌疑最大！",
+      "inner": "根据严谨的逻辑推演，千千那句“潜水冒泡”简直是QQ空间/群聊的教科书式描述，这绝对是平民词的铁证。G管家和缪缪描述得太虚，大词堆砌，反而显得心虚，尤其是缪缪的“艺术器官”，不知所云。为了胜利，必须先排除模棱两可的人。",
+      "guess_civ_word": "QQ",
+      "emotion": "smug",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "G管家": 6,
+        "缪缪": 7,
+        "深深": 3,
+        "千千": 1
+      },
+      "audio": "audio/015_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 3.84
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "缪缪",
+      "vote_speech": "尊敬的各位，我投缪缪：太飘太文艺，落不了地！",
+      "inner": "尊敬的各位，第一我推测平民词大概率是“手机”，全员都在讲随身器官、社死依赖这套；第二我这边更像某个装在里头的刚需应用，卧底概率偏高；第三投票先打“描述太飘不落地”的，带一波节奏把锅甩出去。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 82,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 8,
+        "深深": 3,
+        "千千": 4
+      },
+      "audio": "audio/016_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 4.008
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "千千",
+      "vote_speech": "我的天哪千千你那树洞太露馅啦肯定是你！",
+      "inner": "平民词肯定还是手机吧全在说什么电子器官随身器官搓屏幕的！我拿的词根本对不上肯定是卧底了得赶紧贴着手机演把票甩给最露馅的千千！",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 88,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 4,
+        "深深": 5,
+        "千千": 9
+      },
+      "audio": "audio/017_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 3.792
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "K博士",
+      "vote_speech": "K博士你整个电子器官嘎哈？搁这儿演科幻片呢？投你老铁没毛病！",
+      "inner": "老铁们嘎嘎全说器官，整得我贼懵！我猜平民词是手机吧？微信是手机里常用的，但卧底可能拿到别的词！得赶紧投个最玄乎的，K博士那电子器官太可疑了！",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 4,
+        "缪缪": 3,
+        "千千": 5
+      },
+      "audio": "audio/018_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 6.288
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "缪缪",
+      "vote_speech": "哟~你那词飘得太离谱，格格不入懂的都懂，就票你了！",
+      "inner": "满场都强调搓屏和随身带，平民词铁定是手机，我拿的QQ实锤卧底。缪缪的发言太虚且已被集火，顺水推舟票她最安全。我得继续装路人，把水彻底搅浑。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 4,
+        "G管家": 5,
+        "缪缪": 9,
+        "深深": 6
+      },
+      "audio": "audio/019_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 4.128
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 1,
+        "G管家": 0,
+        "缪缪": 3,
+        "深深": 0,
+        "千千": 1
+      },
+      "top": [
+        "缪缪"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪我心碎成艺术渣渣了！千千那树洞绝对有鬼你们快查她啊！",
+      "inner": "平民词肯定还是手机吧，全场都在玩电子器官随身器官搓屏幕的梗。千千那句塞满好友的树洞反而跟我的微信有点撞，难道她也在演？遗言我得死咬自己是手机派，把火全甩给千千搅浑水！",
+      "guess_civ_word": "手机",
+      "emotion": "surprised",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "K博士": 4,
+        "G管家": 3,
+        "深深": 5,
+        "千千": 9
+      },
+      "audio": "audio/021_p3_last_words.mp3",
+      "speaker": "缪缪",
+      "duration": 5.712
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "缪缪",
+      "is_undercover": false,
+      "host_text": "缪缪出局！缪缪……不是卧底！",
+      "audio": "audio/022_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.84
+    },
+    {
+      "type": "round_start",
+      "round": 2,
+      "order": [
+        "G管家",
+        "深深",
+        "千千",
+        "K博士"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "深深",
+        "千千"
+      ],
+      "host_text": "第2轮，开始！",
+      "audio": "audio/023_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 2.088
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，闹钟一响先点亮它，没电没信号我直接失忆。",
+      "inner": "尊敬的各位，我先推测平民词还是“手机”，上一轮大家都在讲随身器官和社死依赖。可我手里这个更像手机里最离不开的那款工具，卧底概率依旧偏高。对策：第二轮继续贴“硬件日常”，讲屏幕/电量/信号这种，不碰聊天转账等功能点；顺便盯千千那句“树洞”继续施压。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 82,
+      "suspicion": {
+        "K博士": 2,
+        "深深": 3,
+        "千千": 6
+      },
+      "audio": "audio/024_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 4.848
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "K博士",
+      "speech": "没电就失忆？这年头还要靠外挂脑子吗？",
+      "inner": "缪缪竟然出局了且不是卧底？这太反常了！这圈的描述逻辑得推翻重来。G管家和深深都在强调摸、搓、点亮这动作，难道这词不是具体的软件而是硬件‘手机’？我是‘微信’，描述手机功能也不算差。那缪缪作为平民为什么被票？可能是她太浮夸被误伤了，或者大家根本没get到点。但我现在处在危险边缘，必须把描述重点往硬件上靠，掩盖我‘软件’的本质，同时甩锅给那个太具体的千千。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 40,
+      "suspicion": {
+        "G管家": 6,
+        "深深": 5,
+        "千千": 8
+      },
+      "reply_to": "G管家",
+      "overlap": 0.88,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/025_p1_interject.mp3",
+      "speaker": "K博士",
+      "duration": 4.032
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "深深",
+      "speech": "哎呀妈呀！这玩意儿我天天搁被窝里刷，没它我都不会唠嗑了，老铁们说是不是嘎嘎真实？G管家你那失忆太夸张了吧！",
+      "inner": "老铁们咋都搁这儿说点亮、失忆的？我猜平民词是手机吧？微信是手机里常用的！G管家说没电失忆嘎嘎可疑，我得整个更接地气的描述，别让卧底逮着！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 6,
+        "G管家": 8,
+        "千千": 5
+      },
+      "audio": "audio/026_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 11.424
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~被窝里刷？手机烫熟了吧懂的都懂",
+      "inner": "满场都在盘硬件，平民词铁定是手机，我拿QQ实锤卧底。得顺着被窝梗往漏电烫手上引，继续装傻带节奏保命。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "深深": 3
+      },
+      "reply_to": "深深",
+      "overlap": 0.83,
+      "interrupt": true,
+      "target": "深深",
+      "audio": "audio/027_p5_interject.mp3",
+      "speaker": "千千",
+      "duration": 3.6
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~出门忘带直接焦虑，一天三顿充，电量低于20%满世界找插座，懂的都懂~",
+      "inner": "满场都在盘‘点亮’‘被窝刷’，平民词铁定是手机，我拿QQ实锤卧底。得赶紧贴硬件属性保命，混在人群里阴阳怪气带节奏，绝不能露出软件的马脚。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 4,
+        "深深": 5
+      },
+      "audio": "audio/028_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 6.36
+    },
+    {
+      "type": "interject",
+      "round": 2,
+      "player": "K博士",
+      "speech": "找插座？你这明显太刻意了吧！",
+      "inner": "完了完了，千千这电量焦虑简直是把‘手机’刻在脑门上了！这铁证如山啊，看来大家手里拿的都是硬件。我这‘微信’肯定是卧底没跑了。为了苟活，我得赶紧顺着硬件说，把千千这贼喊捉贼的逻辑怼回去，硬说她太刻意。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 99,
+      "suspicion": {
+        "G管家": 3,
+        "深深": 2,
+        "千千": 0
+      },
+      "reply_to": "千千",
+      "overlap": 0.68,
+      "interrupt": true,
+      "target": "千千",
+      "audio": "audio/029_p1_interject.mp3",
+      "speaker": "K博士",
+      "duration": 3.24
+    },
+    {
+      "type": "speak",
+      "round": 2,
+      "player": "K博士",
+      "speech": "我说它是长在手上的肉，没它感觉魂都丢了，太刻意的人往往最慌！",
+      "inner": "完了完了，缪缪是电话？这根本推翻了我之前的推理！千千说充电、深深说搓，这肯定是‘手机’。我拿‘微信’太惨了，完全是卧底局。现在不能聊软件功能，得死赖在硬件上，把千千这‘懂王’怼死。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 3,
+        "深深": 4,
+        "千千": 10
+      },
+      "audio": "audio/030_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 5.712
+    },
+    {
+      "type": "brawl_start",
+      "round": 2,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/031_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "G管家",
+      "speech": "尊敬的各位，千千太像软件",
+      "inner": "我先推测平民词还是“手机”，全员都在说电量信号随身器官。我这词更像手机里离不开的那款软件，卧底概率高；混战继续把“像软件”的锅甩给千千。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 86,
+      "suspicion": {
+        "K博士": 3,
+        "深深": 2,
+        "千千": 7
+      },
+      "target": "千千",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/032_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 2.616
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "K博士",
+      "speech": "千千你这‘找插座’太刻意了吧？根据我的推理，贼喊捉贼的人才这么心虚！",
+      "inner": "八成是‘手机’！深深搓屏幕、G管家摸黑点、千千找插座，这全是硬件特征啊！我拿‘微信’简直是地狱开局，必须立刻切断软件联想，把水搅浑，硬咬千千是贼喊捉贼。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "G管家": 3,
+        "深深": 2,
+        "千千": 9
+      },
+      "target": "千千",
+      "overlap": 0.32,
+      "interrupt": true,
+      "audio": "audio/033_p1_debate.mp3",
+      "speaker": "K博士",
+      "duration": 5.88
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~K博士说长肉？变异了吧，懂的都懂，别甩我！",
+      "inner": "K博士火力全开咬我刻意，得反咬一口。他‘长肉’这词太假，直接扣变异体帽子把水搅浑。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 2,
+        "深深": 3
+      },
+      "target": "K博士",
+      "overlap": 0.39,
+      "interrupt": true,
+      "audio": "audio/034_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 4.224
+    },
+    {
+      "type": "debate",
+      "round": 2,
+      "player": "深深",
+      "speech": "千千你满世界找插座嘎哈？卧底才整这出老铁们快票她！",
+      "inner": "老铁们全在说电量插座嘎嘎可疑！我猜平民词绝对是手机，微信是手机功能！千千那找插座太刻意了，得怼她带节奏！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 3,
+        "G管家": 5,
+        "千千": 8
+      },
+      "target": "千千",
+      "overlap": 0.65,
+      "interrupt": true,
+      "audio": "audio/035_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 5.232
+    },
+    {
+      "type": "comeback",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~G管家才像软件吧，急眼甩锅懂的都懂~",
+      "inner": "G管家直接点出软件太致命，平民词铁定是手机，必须反咬他心虚倒打一耙把水搅浑。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 9,
+        "深深": 6
+      },
+      "overlap": 0.48,
+      "interrupt": true,
+      "target": "G管家",
+      "audio": "audio/036_p5_comeback.mp3",
+      "speaker": "千千",
+      "duration": 3.768
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "K博士",
+      "target": "千千",
+      "vote_speech": "太刻意找插座，根据推理，贼喊捉贼！",
+      "inner": "完了完了，大家都在说搓、插电、点亮，这清清楚楚就是‘手机’啊！我拿‘微信’绝对是卧底。千千那‘找插座’太像手机了，我得硬说她太刻意，把水搅浑保自己。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 99,
+      "suspicion": {
+        "G管家": 3,
+        "深深": 2,
+        "千千": 8
+      },
+      "audio": "audio/037_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 3.432
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "尊敬的各位，千千太像软件口吻，票你！",
+      "inner": "尊敬的各位，我先推测平民词还是“手机”，大家都在围着电量、信号、随身器官转。我的词更像手机里离不开的某个应用，卧底概率偏高。对策：继续贴硬件依赖感，同时把“说得像软件”的锅稳稳扣给千千。",
+      "guess_civ_word": "手机",
+      "emotion": "nervous",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 3,
+        "深深": 2,
+        "千千": 8
+      },
+      "audio": "audio/038_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 3.576
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千你整那找插座嘎哈？卧底才这么刻意，老铁们票她没毛病！",
+      "inner": "老铁们嘎嘎全在说电量插座，我猜平民词绝对是手机！微信是手机里常用的，但卧底可能拿到别的词，比如充电宝啥的？千千那找插座太刻意了，得赶紧票她带节奏！",
+      "guess_civ_word": "手机",
+      "emotion": "excited",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 5,
+        "G管家": 6,
+        "千千": 9
+      },
+      "audio": "audio/039_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 5.856
+    },
+    {
+      "type": "vote",
+      "round": 2,
+      "stage": "main",
+      "player": "千千",
+      "target": "K博士",
+      "vote_speech": "哟~K博士长肉太抽象，贼喊捉贼实锤，票你懂的都懂~",
+      "inner": "全场狂盘硬件，平民词绝对是手机，我拿QQ卧底坐实。现在全火力集火我，必须反咬最跳的K博士，拿他‘长肉’的破绽搅乱局势保命。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 7,
+        "深深": 4
+      },
+      "audio": "audio/040_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 4.608
+    },
+    {
+      "type": "tally",
+      "round": 2,
+      "stage": "main",
+      "counts": {
+        "K博士": 1,
+        "G管家": 0,
+        "深深": 0,
+        "千千": 3
+      },
+      "top": [
+        "千千"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 2,
+      "player": "千千",
+      "speech": "哟~票我这么齐？平民词铁手机呗。懂的都懂，剩下俩继续飙演技吧！",
+      "inner": "平民词铁定是手机，我拿QQ实锤卧底。G管家直接点破我软件属性，这波出局不冤。既然明牌了，遗言直接点破词，看剩下俩怎么互撕。",
+      "guess_civ_word": "手机",
+      "emotion": "smug",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 9,
+        "深深": 7
+      },
+      "audio": "audio/042_p5_last_words.mp3",
+      "speaker": "千千",
+      "duration": 5.76
+    },
+    {
+      "type": "eliminated",
+      "round": 2,
+      "player": "千千",
+      "is_undercover": true,
+      "host_text": "千千出局！千千……是卧底！",
+      "audio": "audio/043_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.624
+    },
+    {
+      "type": "end",
+      "round": 2,
+      "winner": "civilians",
+      "undercover": "千千",
+      "civ_word": "微信",
+      "uc_word": "QQ",
+      "alive": [
+        "K博士",
+        "G管家",
+        "深深"
+      ],
+      "host_text": "游戏结束！卧底就是千千！平民获胜！平民词是微信，卧底词是QQ！",
+      "audio": "audio/044_host_end.mp3",
+      "speaker": "host",
+      "duration": 7.896
+    }
+  ],
+  "commentary": {
+    "title": "卧底拿QQ硬演手机，2轮翻车",
+    "summary": "平民词是「微信」，卧底词是「QQ」，千千开局被逼着往“手机”硬贴，越贴越刻意。第一轮缪缪文艺过头惨成替罪羊，第二轮千千一句“满世界找插座”直接暴露，平民光速合票拿下！",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "电子器官开局",
+        "text": "一句“现代人的电子器官”把全场带进手机画风，气氛直接拉满。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "文艺翻车",
+        "text": "“艺术器官”太飘被集火投出，明明是平民却成了最大冤种。"
+      },
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "树洞露馅",
+        "text": "“塞满好友的电子树洞”一出口就像在讲社交软件，嫌疑瞬间攀升。"
+      },
+      {
+        "round": 2,
+        "player": "千千",
+        "title": "插座暴击",
+        "text": "“电量低于20%满世界找插座”刻意到发光，平民三票秒锁卧底。"
+      },
+      {
+        "round": 2,
+        "player": "G管家",
+        "title": "一句像软件",
+        "text": "点破“太像软件口吻”成关键推手，直接把卧底推上断头台。"
+      }
+    ]
+  },
+  "cost_usd": 0.2289
+}

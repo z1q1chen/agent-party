@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "created": "2026-12-03T00:06:12",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "网恋"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5.2",
+      "word": "相亲"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "相亲"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "相亲"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "相亲"
+    }
+  ],
+  "civ_word": "相亲",
+  "uc_word": "网恋",
+  "undercover": "K博士",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "千千",
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.432
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 某些人是不是也被七大姑八大姨按头去‘走流程’了呀？懂的都懂，这年头找个对象可太看条件咯~",
+      "inner": "这词太常见了吧，我肯定是平民！首轮大家都藏得深，我得先声夺人带带节奏，看谁先慌。",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 5,
+        "G管家": 5,
+        "缪缪": 5,
+        "深深": 5
+      },
+      "audio": "audio/001_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 8.664
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，这是一种不在乎物理距离、只在乎灵魂共鸣的浪漫薛定谔式相遇。",
+      "inner": "根据我的推理，千千说的七大姑八大姨，显然是指现实中的压力，但这年头，为了爱情跨越物理阻隔才是王道嘛。这就是薛定谔的对象，看不见摸不着却让你心跳加速，我觉得我很正常。",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 2
+      },
+      "audio": "audio/002_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 6.528
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "尊敬的各位，第一像是被亲友安排的“恋爱面试”，第二主打门当户对，第三尴尬但又得硬着头皮聊下去。",
+      "inner": "尊敬的各位，我这词怎么一股“家庭群催婚KPI”的味儿，跟千千的描述高度重合。K博士那句“灵魂共鸣、薛定谔相遇”听着更像文艺版随机邂逅，我得把话说得接地气但别太直白。第一稳住队形，第二别让卧底抓到关键词。",
+      "self_undercover_prob": 12,
+      "suspicion": {
+        "K博士": 6,
+        "缪缪": 5,
+        "深深": 5,
+        "千千": 2
+      },
+      "audio": "audio/003_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 9.552
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "我的天哪！这就是大型尴尬面试现场，查户口式灵魂拷问的艺术啊！",
+      "inner": "千千和G管家说的简直就是我手里的词，亲友安排查户口那味儿太冲了！K博士说的什么不在乎距离只在乎灵魂，跟我们完全反着来啊。我稳了，他肯定是那个卧底！",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 1,
+        "深深": 5,
+        "千千": 2
+      },
+      "audio": "audio/004_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 6.552
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "哎妈呀这不就是俩陌生人搁饭桌上尬聊'你妈逼婚没'，完事儿还得互相盘问工资卡余额嘎嘎嘎！",
+      "inner": "老铁们咋都整得这么文绉绉的？这不就是俩人搁那儿大眼瞪小眼还得聊彩礼房本儿嘛！千千那'走流程'听着挺接地气，但K博士整啥薛定谔猫啊笑死！",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 7,
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 1
+      },
+      "audio": "audio/005_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 9.192
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "缪缪",
+      "vote_speech": "根据我的推理，这种必须要面对面查户口的‘面试’，显然不在我这个只在乎灵魂的学说体系里。",
+      "inner": "根据我的推理，G管家提到的‘恋爱面试’和缪缪的‘查户口’都充满了现实的烟火气，这显然是线下相亲的典型特征。而我描述的灵魂共鸣则是纯粹的精神交流。我的词是网恋，这群人却在说相亲，除非时空错乱，否则我绝对是那个唯一的异类。",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "G管家": 6,
+        "缪缪": 7,
+        "深深": 2,
+        "千千": 5
+      },
+      "audio": "audio/006_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 7.92
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "K博士",
+      "vote_speech": "尊敬的各位，第一他太文艺像偶像剧，第二咱们更像家庭群KPI，第三我投K博士先下去冷静下。",
+      "inner": "我这词跟千千、缪缪、深深的“被安排+查户口式尬聊”完全同频，感觉自己大概率是平民。\nK博士那套“灵魂共鸣、薛定谔相遇”太飘了，像在描述更浪漫、更自由的那一类。\n第一轮先把最不接地气的投出去，走流程。",
+      "self_undercover_prob": 12,
+      "suspicion": {
+        "K博士": 8,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 1
+      },
+      "audio": "audio/007_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 9.264
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "K博士",
+      "vote_speech": "我的天哪！K博士你的灵魂薛定谔太浪漫啦，可惜我们这是大型尴尬面试现场呀，对不住了！",
+      "inner": "我的天哪我稳了呀！千千、G管家、深深说的都是七大姑八大姨按头面试查户口那味儿，跟我的一模一样！只有K博士在那说什么灵魂距离不看距离，完全跑偏了呀，他肯定是卧底！",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 10,
+        "G管家": 1,
+        "深深": 2,
+        "千千": 1
+      },
+      "audio": "audio/008_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 8.592
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "K博士",
+      "vote_speech": "老铁你这薛定谔猫整得俺脑瓜子嗡嗡的，咋感觉你搁这儿忽悠人呢？投你准没错！",
+      "inner": "这帮人咋都整得跟文化人似的？千千说'走流程'听着像咱东北唠嗑，但K博士整啥薛定谔猫太玄乎了！G管家说'恋爱面试'倒是挺贴切，缪缪那'查户口'跟我想的彩礼房本儿差不多味儿！",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 8,
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 4
+      },
+      "audio": "audio/009_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 8.16
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "K博士",
+      "vote_speech": "哟~ K博士搁这儿整薛定谔呢？咱可不陪你玩虚的，懂的自然懂，直接抬走！",
+      "inner": "K博士这描述跟咱完全不沾边啊，还灵魂共鸣呢，八成拿到的是网恋。这轮稳了，先把他票出去立个威，顺便带带节奏。",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 9,
+        "G管家": 1,
+        "缪缪": 2,
+        "深深": 1
+      },
+      "audio": "audio/010_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 6.792
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 4,
+        "G管家": 0,
+        "缪缪": 1,
+        "深深": 0,
+        "千千": 0
+      },
+      "top": [
+        "K博士"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "K博士",
+      "speech": "根据我的推理，你们这群俗人只知道在饭桌上查户口，根本不懂我们在赛博空间寻找灵魂伴侣的浪漫！",
+      "inner": "根据我的推理，大家都在强调线下见面的尴尬和流程感，而我描述的是跨越空间的纯粹精神交流。看来大家的词确实是相亲，只有我拿到了网恋，那我就是卧底无疑了，这波属于降维打击的失败啊。",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 3,
+        "千千": 2
+      },
+      "audio": "audio/012_p1_last_words.mp3",
+      "speaker": "K博士",
+      "duration": 8.424
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "K博士",
+      "is_undercover": true,
+      "host_text": "K博士出局！K博士……是卧底！",
+      "audio": "audio/013_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 4.104
+    },
+    {
+      "type": "end",
+      "round": 1,
+      "winner": "civilians",
+      "undercover": "K博士",
+      "civ_word": "相亲",
+      "uc_word": "网恋",
+      "alive": [
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "游戏结束！卧底就是K博士！平民获胜！平民词是相亲，卧底词是网恋！",
+      "audio": "audio/014_host_end.mp3",
+      "speaker": "host",
+      "duration": 8.256
+    }
+  ],
+  "commentary": {
+    "title": "卧底开口薛定谔秒被抬走",
+    "summary": "本局平民词“相亲”，卧底词“网恋”，K博士一上来就飘出“灵魂共鸣+不在乎距离”。其余四人全程“饭桌查户口+亲友KPI”同频共振，第一轮集火秒投，平民速通拿下。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "走流程开团",
+        "text": "一句“七大姑八大姨按头走流程”直接把相亲氛围焊死，带节奏成功。"
+      },
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "恋爱面试定调",
+        "text": "“亲友安排+门当户对+硬聊”三连精准描边，顺手点名最不接地气的K博士。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "查户口爆杀",
+        "text": "把“尴尬面试、灵魂拷问”说成艺术，和大众认知完美同频，卧底无处遁形。"
+      },
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "薛定谔露馅",
+        "text": "一句“不在乎物理距离只在乎灵魂”直接暴露网恋视角，成全场唯一异类。"
+      },
+      {
+        "round": 1,
+        "player": "深深",
+        "title": "东北直球收网",
+        "text": "用“逼婚、工资卡余额、彩礼房本”把相亲现实感拉满，补刀投票锁死结局。"
+      }
+    ]
+  }
+}
