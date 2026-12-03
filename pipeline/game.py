@@ -24,17 +24,46 @@ EPISODES = ROOT / "episodes"
 
 RULES = """游戏：谁是卧底（5人局）。
 - 5名玩家中有1名卧底。平民拿到同一个词，卧底拿到一个相近但不同的词。每个人只知道自己的词，不知道自己是平民还是卧底，也不知道别人的词。
-- 每轮按顺序每人用一句话描述自己的词，不能直接说出词本身（也不能说出词里的字组成的原词），要说得既让同伴认出、又不让卧底猜到。
+- 每轮按顺序每人用一句话（15字以内）描述自己的词，只描述词本身（外形、用途、场景、感受等），不许分析别人、点评发言、表态站队；不能直接说出词本身，要说得既让同伴认出、又不让卧底猜到。
 - 描述完后所有人同时投票，得票最多的出局；平票则平票者进行PK辩护，其余人在平票者中重投，仍平票则本轮无人出局。
 - 主持人只公布出局者是不是卧底。卧底被投出平民胜；只剩3人时卧底仍在则卧底胜。
-- 这是综艺节目：描述时别人可以随时插嘴吐槽；描述结束后有一段“混战”，大家抢着说话、互相怼、甩锅。
+- 这是综艺节目：描述时别人可以插一句短吐槽（8字以内）；描述结束后有一段“混战”，每人只抢一句短话（8字以内），不准长篇讨论。
 - 每次行动你都要先在心里推测“平民词可能是什么”（guess_civ_word）。
 - 如果你判断自己很可能是卧底：贴着你推测的平民词去描述，模仿别人的说法和语气，伪装成平民；主动带节奏、把怀疑甩到别人身上；绝不能暴露你的词和大家的差异。
 - 平民第一轮描述别太直白，留一手，别让卧底一下猜出你们的词，但要让同伴能认出你。
 """
 
-STYLE = """表达要求：用中文，口语化，有梗、好笑、夸张，像综艺节目，适合短视频；符合你的人设口头禅。
-可以点名其他玩家（用他们的名字）。"""
+STYLE = """表达要求：用中文，口语化，有梗，符合你的人设口头禅。所有说出口的话都极短：一句话，严格遵守字数上限，不说废话。
+内心独白（inner）也只写1-2个短句。"""
+
+PUNCT = re.compile(r"[\s，。！？、；：,.!?;:…~～—\-“”‘’\"'（）()《》【】]")
+
+
+def clen(text):
+    """Character count ignoring punctuation and whitespace."""
+    return len(PUNCT.sub("", text))
+
+
+def clip(text, n):
+    """Keep at most n counted characters, then drop trailing punctuation."""
+    out, k = [], 0
+    for ch in text:
+        if not PUNCT.match(ch):
+            if k >= n:
+                break
+            k += 1
+        out.append(ch)
+    return "".join(out).rstrip("，、；：,;:—-…~～ ").strip()
+
+
+def short_inner(text, n_sent=2):
+    parts = re.findall(r"[^。！？!?]+[。！？!?]*", text.strip())
+    return "".join(parts[:n_sent]).strip() or text.strip()
+
+
+# words that mean a description is analysing/judging instead of describing
+ANALYSIS = ("卧底", "平民", "怀疑", "可疑", "我觉得", "我猜", "投票", "投给", "投他", "投她", "投你", "刚才", "前面",
+            "你们", "大家", "谁", "暴露", "跟风", "同意", "有问题")
 
 EMOTIONS = ["calm", "smug", "angry", "surprised", "nervous", "excited"]
 
@@ -129,10 +158,12 @@ class Game:
         return (f"当前第{self.round}轮。存活玩家：{alive}。\n\n公开记录：\n{lines}\n\n"
                 f"你之前的内心想法（只有你知道）：\n{mine}\n")
 
-    def ask(self, p, task, schema, validate):
+    def ask(self, p, task, schema, validate, limit=None):
+        """limit = (field, max_chars, analysis_check). Too long / analysing -> one re-ask, then clip."""
         base = self.context(p) + "\n" + task + "\n输出JSON格式：\n" + schema
         err = None
-        for attempt in range(4):
+        soft_used = False
+        for attempt in range(5):
             user = base + (f"\n\n注意：你上次的输出不合格（{err}），请改正后重新输出。" if err else "")
             msgs = [{"role": "system", "content": self.system_prompt(p)}, {"role": "user", "content": user}]
             try:
@@ -144,6 +175,25 @@ class Game:
                 continue
             err = validate(data)
             if not err:
+                data["inner"] = short_inner(data["inner"])
+                if limit:
+                    field, n, check_analysis = limit
+                    text = data[field].strip()
+                    bad = []
+                    if clen(text) > n:
+                        bad.append(f"{field}有{clen(text)}个字，超过{n}字上限，必须一句话{n}字以内")
+                    hit = [w for w in ANALYSIS if w in text] + [x for x in self.names if x in text]
+                    if check_analysis and hit:
+                        bad.append(f"{field}里有分析/点评/表态（{'、'.join(hit[:3])}），只许描述词本身")
+                    if bad and not soft_used:
+                        soft_used = True
+                        err = "；".join(bad)
+                        self.log(f"  [{p['id']}] re-ask: {err}  <- {text}")
+                        continue
+                    if clen(text) > n:
+                        self.log(f"  [{p['id']}] clipped: {text}")
+                        text = clip(text, n)
+                    data[field] = text
                 return data
             self.log(f"  [{p['id']}] retry: {err}")
         raise RuntimeError(f"{p['id']} failed after retries: {err}")
@@ -178,20 +228,21 @@ class Game:
             return f"发言里出现了你的词「{p['word']}」，这是违规的"
         return None
 
-    def schema_base(self, me, inner="第一人称内心独白2-4句"):
+    def schema_base(self, me, inner="第一人称内心独白1-2个短句"):
         sus = ", ".join(f'"{n}": 0-10' for n in self.alive if n != me)
         return (f'"guess_civ_word": "你推测的平民词", "inner": "{inner}（先想平民词可能是什么，再想对策）", '
                 '"self_undercover_prob": 0-100的整数(你觉得自己是卧底的概率), '
                 f'"suspicion": {{{sus}}}, "emotion": "{"/".join(EMOTIONS)} 之一"')
 
     TASKS = {
-        "speak": ("轮到你发言：用一句话（15-40字）描述你的词。", "发言"),
-        "pk": ("你进入了平票PK！用一句话（15-40字）为自己辩护，说服大家别投你。", "PK辩护"),
-        "last_words": ("你被投票出局了（还不知道自己是不是卧底）。说一句遗言（15-35字），可以留线索或甩锅。", "遗言"),
-        "interject": ("你忍不住插嘴！对刚才那句发言抢一句短话吐槽/接梗/质疑（6-18字，像抢麦打断别人）。", "插嘴"),
-        "debate": ("描述环节结束，进入混战！大家抢着说话。用一句短话（8-22字）点名怀疑某人、怼人或给自己洗白，可以甩锅带节奏。", "混战"),
-        "comeback": ("大家在混战里都在针对你！抢一句短话（8-22字）反击回去。", "反击"),
+        "speak": ("轮到你发言：用一句话描述你的词，15字以内。只描述词本身，不许分析别人、点评发言、表态，不许提任何玩家名字。", "发言"),
+        "pk": ("你进入了平票PK！用一句话为自己辩护，20字以内。", "PK辩护"),
+        "last_words": ("你被投票出局了（还不知道自己是不是卧底）。说一句遗言，15字以内。", "遗言"),
+        "interject": ("你忍不住插嘴！抢一句短吐槽/抢话，8字以内。", "插嘴"),
+        "debate": ("描述环节结束，进入混战！抢一句短话点名怼人或洗白，8字以内，不准长篇讨论。", "混战"),
+        "comeback": ("大家在混战里都在针对你！抢一句短话反击，8字以内。", "反击"),
     }
+    LIMITS = {"speak": 15, "pk": 20, "last_words": 15, "interject": 8, "debate": 8, "comeback": 8}
 
     # -- actions
     def speak(self, name, kind="speak", extra="", **meta):
@@ -199,12 +250,13 @@ class Game:
         task, tag = self.TASKS[kind]
         task += extra
         short = kind in ("interject", "debate", "comeback")
-        schema = "{" + self.schema_base(name, "第一人称内心独白1-2句" if short else "第一人称内心独白2-4句") + \
-                 ', "speech": "你说出口的话"' + (', "target": "你针对的玩家名字（可为空）"' if short else "") + "}"
+        n = self.LIMITS[kind]
+        schema = "{" + self.schema_base(name, "第一人称内心独白1-2个短句") + \
+                 f', "speech": "你说出口的话（{n}字以内）"' + (', "target": "你针对的玩家名字（可为空）"' if short else "") + "}"
 
         def v(d):
             return self._common_check(d, name) or (None if isinstance(d.get("speech"), str) and d["speech"].strip() else "缺少speech") or self._word_check(d["speech"], p)
-        d = self.ask(p, task, schema, v)
+        d = self.ask(p, task, schema, v, limit=("speech", n, kind == "speak"))
         self.notes[name].append(f"第{self.round}轮{tag}时（猜平民词：{d['guess_civ_word'] or '?'}）：{d['inner']}")
         self.public.append(f"[第{self.round}轮{tag}] {name}：{d['speech']}")
         self.log(f"  {name}({tag}): {d['speech']}")
@@ -241,21 +293,14 @@ class Game:
             e["overlap"] = 0.0 if i == 0 else round(self.rng.uniform(0.3, 1.0), 2)
             e["interrupt"] = i > 0
             self.events.append(e)
-        hits = {}
-        for e in lines:
-            if e.get("target"):
-                hits[e["target"]] = hits.get(e["target"], 0) + 1
-        if hits:
-            victim = max(hits, key=hits.get)
-            if hits[victim] >= 2:
-                self.say(victim, "comeback", overlap=round(self.rng.uniform(0.3, 0.7), 2), interrupt=True)
+        # one line per player in the brawl: no comeback round
 
     def vote_one(self, name, candidates, stage):
         p = self.by[name]
         cands = [c for c in candidates if c != name]
         task = (f"现在投票{'（PK后重投，只能在平票者中选）' if stage == 'revote' else ''}。候选：{'、'.join(cands)}。"
-                "选出你认为最可能是卧底的人，并说一句投票宣言。")
-        schema = "{" + self.schema_base(name, "第一人称内心独白1-3句") + f', "vote": "候选人名字之一", "vote_speech": "一句投票宣言（10-30字）"}}'
+                "选出你认为最可能是卧底的人，并用一句话说理由，12字以内。")
+        schema = "{" + self.schema_base(name, "第一人称内心独白1-2个短句") + f', "vote": "候选人名字之一", "vote_speech": "一句投票理由（12字以内）"}}'
 
         def v(d):
             e = self._common_check(d, name)
@@ -266,7 +311,7 @@ class Game:
             if not isinstance(d.get("vote_speech"), str) or not d["vote_speech"].strip():
                 return "缺少vote_speech"
             return self._word_check(d["vote_speech"], p)
-        d = self.ask(p, task, schema, v)
+        d = self.ask(p, task, schema, v, limit=("vote_speech", 12, False))
         self.notes[name].append(f"第{self.round}轮投票时：{d['inner']}（投了{d['vote']}）")
         return dict(type="vote", round=self.round, stage=stage, player=name, target=d["vote"],
                     vote_speech=d["vote_speech"].strip(), inner=d["inner"].strip(),

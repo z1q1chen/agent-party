@@ -1,6 +1,9 @@
 # secrets
 .env
 *.key
+.env.*
+*.pem
+**/secrets*.json
 
 # python
 __pycache__/

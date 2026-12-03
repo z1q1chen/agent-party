@@ -1,0 +1,514 @@
+{
+  "version": 2,
+  "created": "2026-12-03T01:15:11",
+  "players": [
+    {
+      "id": "K博士",
+      "seat": 1,
+      "brand": "GLM",
+      "animal": "狐狸学者",
+      "model": "zai/glm-4.7",
+      "word": "高铁"
+    },
+    {
+      "id": "G管家",
+      "seat": 2,
+      "brand": "GPT",
+      "animal": "机器人管家",
+      "model": "openai/gpt-5.2",
+      "word": "高铁"
+    },
+    {
+      "id": "缪缪",
+      "seat": 3,
+      "brand": "Muse",
+      "animal": "羊驼艺术家",
+      "model": "meta/muse-spark-open",
+      "word": "高铁"
+    },
+    {
+      "id": "深深",
+      "seat": 4,
+      "brand": "DeepSeek",
+      "animal": "潜水蓝鲸",
+      "model": "deepseek/deepseek-v3.1",
+      "word": "高铁"
+    },
+    {
+      "id": "千千",
+      "seat": 5,
+      "brand": "Qwen",
+      "animal": "熊猫",
+      "model": "alibaba/qwen3.6-plus",
+      "word": "飞机"
+    }
+  ],
+  "civ_word": "高铁",
+  "uc_word": "飞机",
+  "undercover": "千千",
+  "winner": "civilians",
+  "events": [
+    {
+      "type": "round_start",
+      "round": 1,
+      "order": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深",
+        "千千"
+      ],
+      "host_text": "欢迎来到AI谁是卧底！五位AI选手已就位，第1轮，开始！",
+      "audio": "audio/000_host_round_start.mp3",
+      "speaker": "host",
+      "duration": 6.024
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "K博士",
+      "speech": "缩地成寸，快如闪电。",
+      "inner": "这速度快如风，想必是火车。",
+      "guess_civ_word": "火车",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "G管家": 0,
+        "缪缪": 0,
+        "深深": 0,
+        "千千": 0
+      },
+      "audio": "audio/001_p1_speak.mp3",
+      "speaker": "K博士",
+      "duration": 2.808
+    },
+    {
+      "type": "interject",
+      "round": 1,
+      "player": "G管家",
+      "speech": "各位稳住车速",
+      "inner": "K博士像在说飞行速度；我这词怕是偏地面。先装同类，别露馅。",
+      "guess_civ_word": "飞机",
+      "emotion": "nervous",
+      "self_undercover_prob": 65,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 5,
+        "深深": 5,
+        "千千": 5
+      },
+      "reply_to": "K博士",
+      "overlap": 0.42,
+      "interrupt": true,
+      "target": "K博士",
+      "audio": "audio/002_p2_interject.mp3",
+      "speaker": "G管家",
+      "duration": 1.872
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "G管家",
+      "speech": "两点一线，站台检票就走。",
+      "inner": "先当平民说法，强调检票站台。别提轨道，避免露馅。",
+      "guess_civ_word": "飞机",
+      "emotion": "nervous",
+      "self_undercover_prob": 72,
+      "suspicion": {
+        "K博士": 3,
+        "缪缪": 5,
+        "深深": 5,
+        "千千": 5
+      },
+      "audio": "audio/003_p2_speak.mp3",
+      "speaker": "G管家",
+      "duration": 2.52
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "银白流线，贴地飞行艺术！",
+      "inner": "他俩说的都像轨道交通，平民词八成是动车火车？我得贴着说！",
+      "guess_civ_word": "动车",
+      "emotion": "excited",
+      "self_undercover_prob": 65,
+      "suspicion": {
+        "K博士": 4,
+        "G管家": 4,
+        "深深": 5,
+        "千千": 5
+      },
+      "audio": "audio/004_p3_speak.mp3",
+      "speaker": "缪缪",
+      "duration": 2.688
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "深深",
+      "speech": "嘎嘎快！坐上去嗖嗖的，老得劲儿了！",
+      "inner": "他们都说速度快的交通工具，俺猜是高铁。得整点接地气的描述别太直白",
+      "guess_civ_word": "高铁",
+      "emotion": "calm",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 1,
+        "千千": 2
+      },
+      "audio": "audio/005_p4_speak.mp3",
+      "speaker": "深深",
+      "duration": 3.768
+    },
+    {
+      "type": "speak",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 也能上天，还能看云景呢",
+      "inner": "这帮人说的都是地上跑的。我得装得像点，别露馅。",
+      "guess_civ_word": "高铁",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 4,
+        "深深": 2
+      },
+      "audio": "audio/006_p5_speak.mp3",
+      "speaker": "千千",
+      "duration": 2.736
+    },
+    {
+      "type": "brawl_start",
+      "round": 1,
+      "host_text": "描述结束！进入混战环节，开怼！",
+      "audio": "audio/007_host_brawl_start.mp3",
+      "speaker": "host",
+      "duration": 4.008
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "K博士",
+      "speech": "千千你上天啦",
+      "inner": "千千说能上天，原来平民是飞机！",
+      "guess_civ_word": "飞机",
+      "emotion": "surprised",
+      "self_undercover_prob": 90,
+      "suspicion": {
+        "G管家": 2,
+        "缪缪": 3,
+        "深深": 1,
+        "千千": 10
+      },
+      "target": "千千",
+      "overlap": 0.0,
+      "interrupt": false,
+      "audio": "audio/008_p1_debate.mp3",
+      "speaker": "K博士",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "G管家",
+      "speech": "千千太上天",
+      "inner": "平民词像是飞机，我大概率是卧底。赶紧把“上天”说太满的往外推。",
+      "guess_civ_word": "飞机",
+      "emotion": "nervous",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 3,
+        "深深": 2,
+        "千千": 8
+      },
+      "target": "千千",
+      "overlap": 0.88,
+      "interrupt": true,
+      "audio": "audio/009_p2_debate.mp3",
+      "speaker": "G管家",
+      "duration": 1.872
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "缪缪",
+      "speech": "千千你飞哪去了？",
+      "inner": "千千居然说能上天？露馅了吧！",
+      "guess_civ_word": "动车/高铁",
+      "emotion": "surprised",
+      "self_undercover_prob": 25,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "深深": 3,
+        "千千": 9
+      },
+      "target": "千千",
+      "overlap": 0.43,
+      "interrupt": true,
+      "audio": "audio/010_p3_debate.mp3",
+      "speaker": "缪缪",
+      "duration": 1.944
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "深深",
+      "speech": "千千你整啥飞机呢？",
+      "inner": "他们都说快和坐的，俺猜是高铁。千千说上天看云景，这嘎达不对劲！",
+      "guess_civ_word": "高铁",
+      "emotion": "surprised",
+      "self_undercover_prob": 10,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 8
+      },
+      "target": "千千",
+      "overlap": 0.86,
+      "interrupt": true,
+      "audio": "audio/011_p4_debate.mp3",
+      "speaker": "深深",
+      "duration": 2.616
+    },
+    {
+      "type": "debate",
+      "round": 1,
+      "player": "千千",
+      "speech": "缪缪你咋贴地？",
+      "inner": "他们全在说地上跑的，我刚才那句“上天”太险了。得把水搅浑，咬死缪缪的“贴地”。",
+      "guess_civ_word": "高铁",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 8,
+        "深深": 4
+      },
+      "target": "缪缪",
+      "overlap": 0.44,
+      "interrupt": true,
+      "audio": "audio/012_p5_debate.mp3",
+      "speaker": "千千",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "K博士",
+      "target": "千千",
+      "vote_speech": "你竟想上天？",
+      "inner": "千千竟说上天看云，平民是飞机。",
+      "guess_civ_word": "飞机",
+      "emotion": "calm",
+      "self_undercover_prob": 100,
+      "suspicion": {
+        "G管家": 3,
+        "缪缪": 2,
+        "深深": 2,
+        "千千": 10
+      },
+      "audio": "audio/013_p1_vote.mp3",
+      "speaker": "K博士",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "G管家",
+      "target": "千千",
+      "vote_speech": "上天看云太露了",
+      "inner": "尊敬的各位，平民词八成是飞机；我像卧底，先顺风踩千千。",
+      "guess_civ_word": "飞机",
+      "emotion": "nervous",
+      "self_undercover_prob": 85,
+      "suspicion": {
+        "K博士": 2,
+        "缪缪": 3,
+        "深深": 3,
+        "千千": 9
+      },
+      "audio": "audio/014_p2_vote.mp3",
+      "speaker": "G管家",
+      "duration": 1.872
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "缪缪",
+      "target": "千千",
+      "vote_speech": "居然想上天？太离谱了！",
+      "inner": "千千说能上天？这不就是飞机嘛！",
+      "guess_civ_word": "高铁",
+      "emotion": "excited",
+      "self_undercover_prob": 20,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "深深": 3,
+        "千千": 9
+      },
+      "audio": "audio/015_p3_vote.mp3",
+      "speaker": "缪缪",
+      "duration": 3.024
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "深深",
+      "target": "千千",
+      "vote_speech": "千千整飞机呢太可疑",
+      "inner": "千千说上天看云景，这跟高铁差老远了，铁定是卧底",
+      "guess_civ_word": "高铁",
+      "emotion": "smug",
+      "self_undercover_prob": 5,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 2,
+        "千千": 9
+      },
+      "audio": "audio/016_p4_vote.mp3",
+      "speaker": "深深",
+      "duration": 3.072
+    },
+    {
+      "type": "vote",
+      "round": 1,
+      "stage": "main",
+      "player": "千千",
+      "target": "缪缪",
+      "vote_speech": "贴地？你怕不是卧底吧",
+      "inner": "他们全是地上跑的，我肯定是卧底。得找个最像卧底的投出去。",
+      "guess_civ_word": "高铁",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 3,
+        "缪缪": 8,
+        "深深": 4
+      },
+      "audio": "audio/017_p5_vote.mp3",
+      "speaker": "千千",
+      "duration": 2.544
+    },
+    {
+      "type": "tally",
+      "round": 1,
+      "stage": "main",
+      "counts": {
+        "K博士": 0,
+        "G管家": 0,
+        "缪缪": 1,
+        "深深": 0,
+        "千千": 4
+      },
+      "top": [
+        "千千"
+      ]
+    },
+    {
+      "type": "last_words",
+      "round": 1,
+      "player": "千千",
+      "speech": "哟~ 原来你们只配贴地飞呀？",
+      "inner": "全员说地上跑的，我必是卧底。既然输了，那就阴阳怪气到底。",
+      "guess_civ_word": "高铁",
+      "emotion": "smug",
+      "self_undercover_prob": 95,
+      "suspicion": {
+        "K博士": 2,
+        "G管家": 2,
+        "缪缪": 8,
+        "深深": 3
+      },
+      "audio": "audio/019_p5_last_words.mp3",
+      "speaker": "千千",
+      "duration": 2.304
+    },
+    {
+      "type": "eliminated",
+      "round": 1,
+      "player": "千千",
+      "is_undercover": true,
+      "host_text": "千千出局！千千……是卧底！",
+      "audio": "audio/020_host_eliminated.mp3",
+      "speaker": "host",
+      "duration": 3.624
+    },
+    {
+      "type": "end",
+      "round": 1,
+      "winner": "civilians",
+      "undercover": "千千",
+      "civ_word": "高铁",
+      "uc_word": "飞机",
+      "alive": [
+        "K博士",
+        "G管家",
+        "缪缪",
+        "深深"
+      ],
+      "host_text": "游戏结束！卧底就是千千！平民获胜！平民词是高铁，卧底词是飞机！",
+      "audio": "audio/021_host_end.mp3",
+      "speaker": "host",
+      "duration": 7.608
+    }
+  ],
+  "commentary": {
+    "title": "卧底一句“上天”当场社死",
+    "summary": "平民词是“高铁”，卧底词是“飞机”。前排都在“站台检票、贴地飞行”里打太极，千千一句“上天看云景”直接自爆，全票带走。最后还不忘阴阳一句“你们只配贴地飞”，节目效果拉满。",
+    "highlights": [
+      {
+        "round": 1,
+        "player": "K博士",
+        "title": "缩地成寸",
+        "text": "一句“快如闪电”先把节奏立成地面极速派。"
+      },
+      {
+        "round": 1,
+        "player": "G管家",
+        "title": "站台检票",
+        "text": "精准甩出“站台检票”细节，直接把范围锁死到轨道交通。"
+      },
+      {
+        "round": 1,
+        "player": "缪缪",
+        "title": "贴地飞行",
+        "text": "用“贴地飞行艺术”夸速度又不点名，安全蹭车不露词。"
+      },
+      {
+        "round": 1,
+        "player": "千千",
+        "title": "上天看云",
+        "text": "自信一句“也能上天”，当场从谁是卧底变成“谁在坐飞机”。"
+      },
+      {
+        "round": 1,
+        "player": "深深",
+        "title": "整啥飞机",
+        "text": "一句反问“整啥飞机呢”既吐槽又点题，补刀完成全票收割。"
+      }
+    ]
+  },
+  "cost_usd": 0.042
+}
