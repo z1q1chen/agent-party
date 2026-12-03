@@ -29,3 +29,6 @@ unity/*.log
 episodes/*.log
 episodes/*.err
 
+recordings/
+screenshots/
+.venv/

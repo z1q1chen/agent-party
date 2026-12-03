@@ -1,0 +1,4 @@
+requests>=2.31
+edge-tts>=7.0
+imageio-ffmpeg>=0.5   # optional: bundled ffmpeg binary (or install ffmpeg with Homebrew)
+Pillow>=10            # optional: contact sheets / image checks
